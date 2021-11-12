@@ -1,1 +1,1 @@
-![Click here to see our project work plan ](https://www.hizliresim.com/mjftt9z)
+[Click here to see our project work plan!](https://www.hizliresim.com/mjftt9z)
