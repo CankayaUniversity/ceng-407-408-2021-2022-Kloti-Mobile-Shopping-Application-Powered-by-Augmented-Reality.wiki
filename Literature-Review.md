@@ -25,7 +25,7 @@ Bu literatür taraması ile mobil uygulamayı geliştirirken kullanılacak olan 
 Today, mobile applications have been developed to meet many needs of people.With Kloti, we aim to enable users to shop more efficiently.Thanks to this application , users prevent them from buying the product they want without worrying about how their product will look on them and from dealing with the return process .With this application, users can see how the product they want to buy will stand on them with virtual reality.In addition, thanks to the location information of the users in the application, the product can reach their hands during the day since the delivery will be made from the store closest to the users' homes.With the help of virtual reality , users will not have to wait for the product to reach their hands to try it , so that their shopping will be more efficient .
 In this project, we will use the Flutter language because Flutter is the most efficient programming language for mobile application development today.
 
-## Major Ideas:
+# Major Ideas:
 While researching studies developed with Flutter that focus on online shopping, our general impression is that there are many resources about Flutter, but few resources for applications that work with augmented reality. That's why we had a bit of a hard time searching for sources. In general, in the articles we read, we realized that there are too few applications that use flutter and augmented reality at the same time, so we wanted to deal with flutter and augmented reality separately. We have numbered the 3 main findings section below according to their subjects.
 
  * ## Flutter
