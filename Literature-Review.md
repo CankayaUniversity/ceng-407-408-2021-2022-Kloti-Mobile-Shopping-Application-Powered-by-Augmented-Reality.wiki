@@ -54,7 +54,7 @@ In the article named “Augmented reality marketing: How mobile AR-apps can impr
 
 The article titled "Service innovation: Using augmented reality in the IKEA Place app" by Selcen Ozturkcan describes the mobile application called "IKEA Place", created by IKEA using augmented reality. Inspired by this application, which eliminates the problems of not fitting the product or not liking the fabric when purchasing a product from IKEA for the customer's home, we decided to make an application where the customer can try on the clothes they want to buy. In this way, customers would be able to do their shopping without leaving their home or trying on the clothes they want to buy. 
 
-* ## Conclusion:
+## Conclusion:
 
 
 ## References
