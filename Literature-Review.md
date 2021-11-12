@@ -58,6 +58,8 @@ The article titled "Service innovation: Using augmented reality in the IKEA Plac
 
 ## Conclusion :
 
+In line with the increasing online shopping demands of people with the pandemic process, we decided to develop an application that allows users to shop for the clothes they want to buy without leaving their home, without thinking about what the clothes will look like on them, and without wasting time trying on these clothes. As a result of the articles we reviewed, we realized that there are few mobile applications that use Flutter and augmented reality at the same time, and we can turn this into an advantage, so we decided to combine these two different topics in one mobile clothing application. 
+
 
 ## References:
 
