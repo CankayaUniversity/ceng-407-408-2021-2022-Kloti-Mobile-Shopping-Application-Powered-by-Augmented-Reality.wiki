@@ -1,4 +1,34 @@
 # Table Of Contents
+1. INTRODUCTION 
+>* 1.2 Scope of Project
+>* 1.3 Glossary
+2. OVERALL DESCRIPTION
+>* 2.1 Product Perspective
+>* 2.2 Memory Constraints
+>* 2.3 Operations
+>* 2.4 Product Functions
+>* 2.5 User Characteristics
+>* * 2.5.1 Customers
+>* * 2.5.2 Employees
+3. REQUIREMENTS SPECIFICATION
+>* 3.1 External Interface Requirements
+>* * 3.1.1 User Interfaces
+>* * 3.1.2 Hardware Interfaces
+>* * 3.1.3 Software Interfaces
+>* * 3.1.4 Communication Interfaces
+>* 3.2 Functional Requirements
+>* * 3.2.1 Customer Use Case
+>* * 3.2.2 Employee Use Case
+>* 3.3 Performance Requirements
+>* 3.4 Security Requirements
+>* 3.5 Design Constraints
+>* 3.6 Software System Attributes
+>* * 3.6.1 Portability
+>* * 3.6.2 Performance
+>* * 3.6.3 Adaptability
+>* * 3.6.4 Reliability
+>* * 3.6.5 Security
+>* * 3.6.6 Maintainability
 
 ## 1. INTRODUCTION 
 The purpose of this document is to describe the shopping application called Kloti. This application aims that customers who will use the application can easily access the clothes (products) they want by minimizing the time they will spend for shopping in the place or time they want, and try these products with their cameras. This document describes the requirements of the project in detail. With SRS, how users and employees interact with the application is explained visually. 
@@ -150,6 +180,8 @@ Users must be connected to the internet to use the application.
 **Diagram:**
 
 ![CustomerDiagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/CustomerDiagram.png)
+`Figure 1:Customer Use Case`
+
 
 **Brief Description:**
 
@@ -188,5 +220,85 @@ Customer diagram shows the actions that the customer can perform while using the
 
 **Use Case:**
 
-* 
-* 
+* Login
+* Profile Management
+* Approval Order
+* View Order
+* Show Status
+* Logout
+
+**Diagram:**
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/EmployeeDiagram.png)
+
+`Figure 2:Employee Use Case`
+
+**Brief Description:** 
+
+The Employee diagram explains the operations Employee can perform Login,Profile Management,Approval Order,View Order,Show Status and Logout.
+
+**Initial Step by Step Description:**
+
+1. Employees login system with their username and given password then employees click login button for login system.
+1.1 If   employees  enter the wrong information system, send the message “ try again”.
+1.2 If Employees can login successfully ,the system confronts the main menu to the Employee.
+ 
+2. Employees can change their information: phone number,username,password.
+2.1 Employees select profil management in the main menu and they select edit information and they can change.
+2.2 They save  new information with the click save button in the profile management page.
+3. Employees can approve orders when clicking the approval button   in the main menu.
+3.1 If Employees approve an order they see a detailed order.
+3.2 If  Employees do not approve ,employees continue to search order.
+4. Employees can view orders when clicking the  approval button  in the main menu.
+4.1  Employees can see who is ordered,what is it ordered,and thecustomer ‘s address phone number.
+5. Employees can view the status of the order, enter information such as whether it was delivered or on the way to the system.
+5.1  If employees deliver the product, employees click the work done button  and then write which date delivers the product to the customer in the order page.
+5.2  If the employees do not deliver the product, they write the status of the order on the order page, such as preparing or on the way.
+6. Employees can logout in the system.
+6.1 If employees click the logout button in the main menu employees logout system.
+
+### 3.3 Performance Requirements
+
+There are no version restrictions for iOS users. For Android users, a mobile phone or tablet with at least Android 11.0 is required.
+
+### 3.4 Security Requirements
+
+We aim to take care to protect the personal information of all users registered in our application. Only the developers of the application will have access to the home addresses, phone numbers and e-mail addresses of the users. In addition, our application does not accept easy-to-guess passwords to keep users' accounts safe.
+
+### 3.5 Design Constraints
+
+This application is designed so that customers can try the products they want to buy while shopping online.It is also aimed to be a source of income for people who want to earn money by being a courier.
+An internet connection is required to use the application.
+
+### 3.6 Software System Attributes 
+
+#### 3.6.1 Portability
+
+This application can be used on mobile phones and tablets with both Android and IOS operating systems, so users must download the application from Google Play Store and App Store to use the application.
+
+#### 3.6.2 Performance 
+
+It is planned that the user will be able to use the application for a long time.
+
+#### 3.6.3 Adaptability
+
+It is important that the application is updated every season because clothing brands offer their new products for sale at the beginning of the season.
+
+#### 3.6.4 Reliability
+
+Customers will be able to return the clothes they purchased within 15 days when they encounter a problem.
+
+#### 3.6.5 Security
+
+Captcha Verification will be used while users are logging in, thus verifying that the user trying to login is human.
+
+#### 3.6.6 Maintainability
+
+Taking into account the demands of the users, the application can be updated and new features can be added to the application.
+
+
+
+
+
+
+
