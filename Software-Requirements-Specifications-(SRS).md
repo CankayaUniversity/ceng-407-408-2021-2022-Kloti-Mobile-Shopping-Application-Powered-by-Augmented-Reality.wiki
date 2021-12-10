@@ -65,6 +65,128 @@ Employees will be able to log in, order accept/reject, google maps, edit profile
 
 ## 2.4 Product Functions
 
-
+![Register](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Customer_Register.PNG)
  
+**Register:**  Allows users to register to the application. 
 
+![Login](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Customer_Login.PNG)
+
+**Login:**  Allows users to log into their account in the app.
+ 
+![ShoppingCart](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Customer_ShoppingCart.PNG)
+
+**Shopping Cart:** Users can add the selected clothes to the shopping cart before making the payment.
+
+![EditProfile](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Customer_EditProfile.PNG)
+
+**Edit Profile:** Allows customers to edit their profile.
+
+![Catalog](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Customer_Catalog.PNG)
+
+**Catalog:** The menu where customers can see the clothes.
+
+![EmployeeLogin](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Employee_Login.PNG)
+
+**Login:** Allows employees to log into the application.
+
+![OrderAcceptReject](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Employee_Order_Accept_Reject.PNG)
+
+**Order Accept / Reject:** Employees can accept or reject their orders
+
+![GoogleMaps](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Employee_Google_Maps.PNG)
+
+**Google Maps:**  Employees can see where the order came from and their own location.
+
+![EmployeeEditProfile](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Employee_EditProfile.PNG)
+
+**Edit Profile:**  Employees can edit their profiles.
+
+![ActivityStatus](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Employee_ActivityStatus.PNG)
+
+**Activity Status:** Employees can make themselves online during working hours.
+
+![PreviousOrders](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Employee_PreviousOrders.PNG)
+
+**Previous Orders:**  Allows employees to see the orders they have delivered.
+
+### 2.5 User Characteristics
+
+#### 2.5.1 Customers
+Customers are expected to have an intermediate level of knowledge of today's mobile applications.
+
+#### 2.5.2 Employees
+Employees are expected to have the ability to read google maps and have a high level of mobile application knowledge.
+
+All user types should have an intermediate level of Turkish in order to use the application. 
+
+## 3. REQUIREMENTS SPECIFICATION
+
+### 3.1 External Interface Requirements
+
+#### 3.1.1 User Interfaces
+Our application will have 2 different interfaces for customers and employees. All interfaces will be easy and understandable to use.In both interfaces, the user will be able to access the desired action from the hamburger menu.Both interfaces will have login,logout and profile management screens.Employees will have a map in their interface and employees will be able to see which order zone they are in.In addition, when the order comes to the employee, the employee will be able to see where the order will go from that map.Also the language of our application will be Turkish.
+
+#### 3.1.2 Hardware Interfaces
+Our application will work on IOS and Android as a mobile operating system.
+
+#### 3.1.3 Software Interfaces
+Since we will use Flutter in our application, it will be cross-platform.We will use Firebase developed by Google for data storage.We will use GPS for location services in our application.
+
+#### 3.1.4 Communication Interfaces
+Users must be connected to the internet to use the application.
+
+### 3.2 Functional Requirements
+
+#### 3.2.1 Customer Use Case
+
+**Use Case:**
+* Sign Up 
+* Login
+* Profile Management
+* Choose a catalog
+* Give an order
+* Logout
+
+**Diagram:**
+
+![CustomerDiagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/CustomerDiagram.png)
+
+**Brief Description:**
+
+Customer diagram shows the actions that the customer can perform while using the mobile application.Even if the customer does not log in to the application,can see and examine the catalogs and the products in the catalogues.The customer can execute the following functions:Sign Up,Login,Profile Management,Choose a catalog,Give an Order,Logout.
+
+**Initial Step by Step Description:**
+
+**1.** Customers can register to the application by entering their personal information (name, surname, address, e-mail, phone number) and creating a password.
+
+**2.** Customers must use their email and password to log in to the application. After entering the information, they must successfully pass the Captcha Verification.
+
+   **2.1** If Captcha Verification is unsuccessful, a warning message will appear on the screen.
+   **2.2** If the password or email are invalid, the customer should re-login. 
+
+**3.** After successfully logging into the app ,customers can change their phone number, password and address or view their profile from their profile page.
+
+**4.** Customers can choose products from the catalog.
+
+   **4.1** If the customer is not logged in to the application,the customer can select a product from the catalog, but must log in to add it to the shopping cart.
+
+**5.** Customers can try the product they want to buy with AR, then add the product to the shopping cart.
+
+   **5.1** If the customer does not want to try the product,can add it directly to the shopping cart.
+
+**6.** Customers can edit the shopping cart and add multiple products.
+
+   **6.1**If the customer does not like the product, can remove it from the shopping cart.
+
+**7.** If the customer likes the product, the customer chooses the address to which the order will be sent and confirms the order with a cash payment method.
+
+   **7.1** If the customer cancels the order, it returns to the shopping cart.
+
+**8.** The customer can log out of the account at any time.
+
+#### 3.2.2 Employee Use Case
+
+**Use Case:**
+
+* 
+* 
