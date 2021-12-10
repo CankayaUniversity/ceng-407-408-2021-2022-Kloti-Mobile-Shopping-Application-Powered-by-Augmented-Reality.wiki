@@ -1,7 +1,7 @@
 # Table Of Contents
 [1. INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#1-introduction)
 >* ##### [1.2 Scope Of The Project](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#12-scope-of-project)
->* ##### [1.3 Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#13-glossary)
+>* ##### [1.3 Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#13-glossary-1)
 [2. OVERALL DESCRIPTION](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#2-overall-description)
 >* ##### [2.1 Product Perspective](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#21-product-perspective)
 >* ##### [2.2 Memory Constraints](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#22-memory-constraints)
