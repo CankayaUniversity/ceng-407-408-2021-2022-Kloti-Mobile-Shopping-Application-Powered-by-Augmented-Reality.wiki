@@ -1,24 +1,24 @@
 # Table Of Contents
 [1. INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#1-introduction)
->* ##### 1.2 Scope of Project
->* ##### 1.3 Glossary
-2. OVERALL DESCRIPTION
->* ##### 2.1 Product Perspective
->* ##### 2.2 Memory Constraints
->* ##### 2.3 Operations
->* ##### 2.4 Product Functions
->* ##### 2.5 User Characteristics
->* * 2.5.1 Customers
->* * 2.5.2 Employees
-3. REQUIREMENTS SPECIFICATION
->* ##### 3.1 External Interface Requirements
->* * 3.1.1 User Interfaces
->* * 3.1.2 Hardware Interfaces
->* * 3.1.3 Software Interfaces
->* * 3.1.4 Communication Interfaces
->* ##### 3.2 Functional Requirements
->* * 3.2.1 Customer Use Case
->* * 3.2.2 Employee Use Case
+>* ##### [1.2 Scope Of The Project](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#12-scope-of-project)
+>* ##### [1.3 Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#13-glossary)
+[2. OVERALL DESCRIPTION](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#2-overall-description)
+>* ##### [2.1 Product Perspective](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#21-product-perspective)
+>* ##### [2.2 Memory Constraints](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#22-memory-constraints)
+>* ##### [2.3 Operations](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#23-operations)
+>* ##### [2.4 Product Functions](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#24-product-functions)
+>* ##### [2.5 User Characteristics](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#25-user-characteristics)
+>* * [2.5.1 Customers](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#251-customers)
+>* * [2.5.2 Employees](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#252-employees)
+[3. REQUIREMENTS SPECIFICATION](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#3-requirements-specification)
+>* ##### [3.1 External Interface Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#31-external-interface-requirements)
+>* * [3.1.1 User Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#311-user-interfaces)
+>* * [3.1.2 Hardware Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#312-hardware-interfaces)
+>* * [3.1.3 Software Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#313-software-interfaces)
+>* * [3.1.4 Communication Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#314-communication-interfaces)
+>* ##### [3.2 Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#32-functional-requirements)
+>* * [3.2.1 Customer Use Case](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#321-customer-use-case)
+>* * [3.2.2 Employee Use Case](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#322-employee-use-case)
 >* ##### 3.3 Performance Requirements
 >* ##### 3.4 Security Requirements
 >* ##### 3.5 Design Constraints
