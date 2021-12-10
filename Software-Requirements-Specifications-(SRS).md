@@ -1,28 +1,28 @@
 # Table Of Contents
-1. INTRODUCTION 
->* 1.2 Scope of Project
->* 1.3 Glossary
+[1. INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#1-introduction)
+>* ##### 1.2 Scope of Project
+>* ##### 1.3 Glossary
 2. OVERALL DESCRIPTION
->* 2.1 Product Perspective
->* 2.2 Memory Constraints
->* 2.3 Operations
->* 2.4 Product Functions
->* 2.5 User Characteristics
+>* ##### 2.1 Product Perspective
+>* ##### 2.2 Memory Constraints
+>* ##### 2.3 Operations
+>* ##### 2.4 Product Functions
+>* ##### 2.5 User Characteristics
 >* * 2.5.1 Customers
 >* * 2.5.2 Employees
 3. REQUIREMENTS SPECIFICATION
->* 3.1 External Interface Requirements
+>* ##### 3.1 External Interface Requirements
 >* * 3.1.1 User Interfaces
 >* * 3.1.2 Hardware Interfaces
 >* * 3.1.3 Software Interfaces
 >* * 3.1.4 Communication Interfaces
->* 3.2 Functional Requirements
+>* ##### 3.2 Functional Requirements
 >* * 3.2.1 Customer Use Case
 >* * 3.2.2 Employee Use Case
->* 3.3 Performance Requirements
->* 3.4 Security Requirements
->* 3.5 Design Constraints
->* 3.6 Software System Attributes
+>* ##### 3.3 Performance Requirements
+>* ##### 3.4 Security Requirements
+>* ##### 3.5 Design Constraints
+>* ##### 3.6 Software System Attributes
 >* * 3.6.1 Portability
 >* * 3.6.2 Performance
 >* * 3.6.3 Adaptability
