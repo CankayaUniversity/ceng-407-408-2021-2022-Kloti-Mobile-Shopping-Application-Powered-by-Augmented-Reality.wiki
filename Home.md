@@ -16,6 +16,10 @@ Cemre Özmen - 201711053
  *  Literature Review 
 
  *  Project Work Plan
+
+ *  Project Web Page
  
- * Software Requirements Specifications
+ * Software Requirements Specifications (SRS)
+ 
+ * Software Design Document (SDD)
 
