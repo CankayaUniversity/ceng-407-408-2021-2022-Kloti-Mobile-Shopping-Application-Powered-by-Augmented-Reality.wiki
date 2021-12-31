@@ -52,36 +52,36 @@
 ```
                                                   List Of Figures
 ```
-Figure 1:
-Figure 2:
-Figure 3:
-Figure 4:
-Figure 5:
-Figure 6:
-Figure 7:
-Figure 8:
-Figure 9:
-Figure 10:
-Figure 11:
-Figure 12:
-Figure 13:
-Figure 14:
-Figure 15:
-Figure 16:
-Figure 17:
-Figure 18:
-Figure 19:
-Figure 20:
-Figure 21:
-Figure 22:
-Figure 23:
-Figure 24:
-Figure 25:
-Figure 26:
-Figure 27:
-Figure 28:
-Figure 29:
-Figure 30:
+Figure 1: Class Diagram
+Figure 2: Sign Up Activity Diagram
+Figure 3: Login Activity Diagram
+Figure 4: Profile Management Activity Diagram
+Figure 5: Product Selection Activity Diagram
+Figure 6: Give An Order Activity Diagram
+Figure 7: Show Status Activity Diagram
+Figure 8: Approval View  Activity Diagram
+Figure 9: Profile Management Activity Diagram
+Figure 10: Splash Screen UI 
+Figure 11: Home UI
+Figure 12: Unknown User Hamburger Menu UI 
+Figure 13: Registered User Hamburger Menu UI
+Figure 14: Login UI
+Figure 15: Register UI
+Figure 16: Catalog For Clothe Type UI
+Figure 17: Catalog For Model UI
+Figure 18: Examination UI
+Figure 19: Shopping Cart UI
+Figure 20: Payment UI
+Figure 21: AR UI
+Figure 22: Costumer Edit Profile UI
+Figure 23: Employee Home UI
+Figure 24: Previous Orders UI
+Figure 25: Employee Edit Profile UI
+Figure 26: Customer Sequence Diagram
+Figure 27: Employee Sequence Diagram
+Figure 28: Employee Sequence Diagram (continued)
+Figure 29: ER Diagram
+Figure 30: No-SQL Diagram
 
 
 
