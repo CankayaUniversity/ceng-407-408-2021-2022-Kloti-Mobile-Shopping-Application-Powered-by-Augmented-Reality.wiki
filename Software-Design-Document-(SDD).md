@@ -83,6 +83,10 @@ All the features of this application, which allows people to try on the clothes 
 
 ### 2.1 Class Diagram
 
+![ClassDiagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/class_diagram.png)
+```
+                  Figure 1 : Class Diagram
+```
 ### 2.2 Activity Diagrams
 
 #### 2.2.1 Customer Activity Diagram
@@ -90,30 +94,48 @@ All the features of this application, which allows people to try on the clothes 
 ##### 2.2.1.1 Sign Up 
 ![SignUpActivity](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/SıgnUpActivity.png)
 ```
-                  Figure 1 : Sign Up Activity Diagram
+                  Figure 2 : Sign Up Activity Diagram
 ```
 ##### 2.2.1.2 Login 
 ![Login](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/LoginActivity.png)
 ```
-                  Figure 2 : Login Activity Diagram
+                  Figure 3 : Login Activity Diagram
 ```
 ##### 2.2.1.3 Profile Management
 ![ProfileManagement](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ProfileManagementActivity.png)
 ```
-                  Figure 3 : Profile Management Activity Diagram
+                  Figure 4 : Profile Management Activity Diagram
 ```
 ##### 2.2.1.4 Product Selection
 ![ProductSelection](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ProductSelectionActivity.png)
 ```
-                  Figure 4 : Product Selection Activity Diagram
+                  Figure 5 : Product Selection Activity Diagram
 ```
 ##### 2.2.1.5 Give An Order
 ![GiveAnOrder](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/GıveAnOrderActivity.png)
 ```
-                  Figure 5 : Give An Order Activity Diagram
+                  Figure 6 : Give An Order Activity Diagram
 ```
 
-### 2.2.2 Employee Activity Diagram 
+### 2.2.2 Employee Activity Diagram
+
+##### 2.2.2.1 Show Status
+![GiveAnOrder](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/show_status.png)
+```
+                  Figure 7 : Show Status Activity Diagram
+```
+
+##### 2.2.2.2 Approval View 
+![GiveAnOrder](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/approval_3.png)
+```
+                  Figure 8 : Approval View  Activity Diagram
+```
+##### 2.2.2.3 Profile Management
+![GiveAnOrder](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/EMPLOYEE_PROFIL_MANAGMENT.png)
+```
+                  Figure 9 :  Profile Management Activity Diagram
+```
+ 
 ### 2.3 Used Drawing Tools 
 ### 2.4 Constraints And Expectations
 
@@ -232,13 +254,23 @@ Since this application will be developed for use on Android and Apple devices, t
 ```
 
 ### 6.1.2 Employee Sequence Diagram
-![EmployeeSequence]()
+![EmployeeSequence](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Employee_sequence_diagram1.png)
 ```
                   Figure x : Employee Sequence Diagram
 ```
+![EmployeeSequence](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Employee_Sequence_Diagram_2.png)
+```
+                  Figure x : Employee Sequence Diagram (continued)
+```
+
 ## 7.Database Design 
 ### 7.1 ER Diagram
 ![ERDiagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ERDiagram.png)
 ```
                   Figure x : ER Diagram
+```
+### 7.2 No-SQL Diagram
+![ERDiagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/nosql_1)
+```
+                  Figure x : No-SQL Diagram
 ```
