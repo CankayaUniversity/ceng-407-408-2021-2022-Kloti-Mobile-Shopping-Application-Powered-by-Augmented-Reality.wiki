@@ -124,18 +124,21 @@ All the features of this application, which allows people to try on the clothes 
 ```
                   Figure 7 : Show Status Activity Diagram
 ```
+If the employee has delivered the product to the customer, employee logs in to the application, clicks the  statu of order button from the main menu, selects the order he delivered from the screen that appears, then selects the day and time he delivered and saves this information.
 
-##### 2.2.2.2 Approval View 
+##### 2.2.2.2 Approval & View 
 ![GiveAnOrder](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/approval_3.png)
 ```
                   Figure 8 : Approval View  Activity Diagram
 ```
+After the employee logs into the application, she sees the orders that need to be delivered and clicks the confirm button next to the order to confirm the order she wants to deliver, then she sees the details of the order.
+
 ##### 2.2.2.3 Profile Management
 ![GiveAnOrder](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/EMPLOYEE_PROFIL_MANAGMENT.png)
 ```
                   Figure 9 :  Profile Management Activity Diagram
 ```
- 
+After logging into the application, users can click the edit profile button from the main menu and change the information they want to change from the page that opens.
 ### 2.3 Used Drawing Tools 
 ### 2.4 Constraints And Expectations
 
