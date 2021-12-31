@@ -29,6 +29,19 @@ All the features of this application, which allows people to try on the clothes 
 * Chapter 6 contains a sequence diagram that explains how objects interact with each other.
 * Chapter 7 contains ER and No-SQL diagram explaining database design.
 
+## 2.Design Approach And Constraints 
+
+### 2.1 Class Diagram
+
+### 2.2 Activity Diagrams
+
+#### 2.2.1 Customer Activity Diagram
+
+
+### 2.2.2 Employee Activity Diagram 
+### 2.3 Used Drawing Tools 
+### 2.4 Constraints And Expectations
+
 ## 4. SYSTEM INTERFACES
 ### 4.1 External System Interfaces
 No external interfaces.
