@@ -192,7 +192,9 @@ After logging into the application, users can click the edit profile button from
 "Visual Paradigm"[3] is used for Employee Activity & Sequence Diagram.
 
 ## 3.Architecture 
-![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Architecture.PNG)
+![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Architecture.png)
+
+
 ### 3.1 Software Architecture
 Kloti Mobile Application software will be designed according to the figure above.This application can be accessed from both Android and IOS devices.Firebase will be used for database in the application.Customer, employee and customer's previous orders will be kept in the database. 
 
