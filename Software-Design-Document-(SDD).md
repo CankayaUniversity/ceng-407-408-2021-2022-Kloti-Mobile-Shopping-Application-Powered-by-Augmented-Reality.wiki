@@ -61,3 +61,15 @@ Since this application will be developed for use on Android and Apple devices, t
 ```
                   Figure x : Login UI 
 ```
+
+#### 5.2.1.6 Costumer Register Page
+![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/UserRegisterPage.PNG)
+```
+                  Figure x : Register UI 
+```
+
+#### 5.2.1.7 Catalog For Clothe Type
+![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/CatalogForClothType.PNG)
+```
+                  Figure x : Catalog For Clothe Type UI 
+```
