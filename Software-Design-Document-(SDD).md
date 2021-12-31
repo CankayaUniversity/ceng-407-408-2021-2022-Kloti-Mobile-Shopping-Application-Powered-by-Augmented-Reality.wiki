@@ -192,6 +192,11 @@ After logging into the application, users can click the edit profile button from
 "Visual Paradigm"[3] is used for Employee Activity & Sequence Diagram.
 
 ## 3.Architecture 
+### 3.1 Software Architecture
+Kloti Mobile Application software will be designed according to the figure above.This application can be accessed from both Android and IOS devices.Firebase will be used for database in the application.Customer, employee and customer's previous orders will be kept in the database. 
+
+### 3.2 Hardware Architecture
+Any device with an IOS or Android operating system is sufficient. 
 
 ## 4. SYSTEM INTERFACES
 ### 4.1 External System Interfaces
