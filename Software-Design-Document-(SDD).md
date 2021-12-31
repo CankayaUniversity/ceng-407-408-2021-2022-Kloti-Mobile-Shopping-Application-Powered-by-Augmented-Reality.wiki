@@ -10,6 +10,45 @@
 >* ### 2.2 Activity Diagrams
 >* #### 2.2.1 Customer Activity Diagram
 >* ##### 2.2.1.1 Sign Up
+>* ##### 2.2.1.2 Login
+>* ##### 2.2.1.3 Profile Management
+>* ##### 2.2.1.4 Product Selection
+>* ##### 2.2.1.5 Give An Order
+>* #### 2.2.2 Employee Activity Diagram
+>* ### 2.3 Used Drawing Tools
+>* ### 2.4 Constraints And Expectations
+3. ARCHITECTURE DESIGN
+>* ### 3.1 Software Architecture
+>* ### 3.2 Hardware Architecture
+4.SYSTEM INTERFACES
+>* ### 4.1 External System Interfaces
+5. USER INTERFACE DESIGN
+>* ### 5.1 Navigation
+>* ### 5.2 Screen Definitions
+>* #### 5.2.1 Page Descriptions
+>* ##### 5.2.1.1 Splash Screen
+>* ##### 5.2.1.2 Costumer Home Page & Company Catalog Page
+>* ##### 5.2.1.3 Hamburger Menu For Unknown User
+>* ##### 5.2.1.4 Hamburger Menu For Registered User
+>* ##### 5.2.1.5 Login Page
+>* ##### 5.2.1.6 Costumer Register Page
+>* ##### 5.2.1.7 Catalog For Clothe Type Page
+>* ##### 5.2.1.8 Catalog For Models Page
+>* ##### 5.2.1.9 Clothe Examination Page & Try Button
+>* ##### 5.2.1.10 Costumer Shopping Cart Page
+>* ##### 5.2.1.11 Catalog For Models Page
+>* ##### 5.2.1.12 Costumer AR Camera
+>* ##### 5.2.1.13 Costumer Edit Profile Page
+>* ##### 5.2.1.14 Employee Home Page
+>* ##### 5.2.1.15 Employee Previous Orders Page
+>* ##### 5.2.1.16 Employee Edit Profile Page
+6.PROCESS DESIGN
+>* ### 6.1 Sequence Diagrams
+>* #### 6.1.1 Customer Sequence Diagram
+>* #### 6.1.2 Employee Sequence Diagram
+7.DATABASE DESIGN
+>* ### 7.1 ER Diagram
+
 
 
 
@@ -122,7 +161,7 @@ Since this application will be developed for use on Android and Apple devices, t
                   Figure x : Register UI 
 ```
 
-#### 5.2.1.7 Catalog For Clothe Type
+#### 5.2.1.7 Catalog For Clothe Type Page
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/CatalogForClothType.PNG)
 ```
                   Figure x : Catalog For Clothe Type UI 
@@ -134,7 +173,7 @@ Since this application will be developed for use on Android and Apple devices, t
                   Figure x : Catalog For Model UI 
 ```
 
-#### 5.2.1.9 Cloth Examination Page & Try Button
+#### 5.2.1.9 Clothe Examination Page & Try Button
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ClothExaminationPageAndTryButton.PNG)
 ```
                   Figure x : Examination UI 
@@ -170,7 +209,7 @@ Since this application will be developed for use on Android and Apple devices, t
                   Figure x : Employee Home UI
 ```
 
-#### 5.2.1.15 Employee Previous OrdersPage
+#### 5.2.1.15 Employee Previous Orders Page
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/EmployeePreviousOrders.PNG)
 ```
                   Figure x : Previous Orders UI
