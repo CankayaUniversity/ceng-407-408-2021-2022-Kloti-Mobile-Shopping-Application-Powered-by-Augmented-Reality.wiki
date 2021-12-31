@@ -85,3 +85,16 @@ Since this application will be developed for use on Android and Apple devices, t
 ```
                   Figure x : Examination UI 
 ```
+
+#### 5.2.1.10 Costumer Shopping Cart Page
+![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/UserShoppingCart.PNG)
+```
+                  Figure x : Shopping Cart UI 
+```
+
+#### 5.2.1.11 Catalog For Models Page
+![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/UserPaymentPage.PNG)
+```
+                  Figure x : Payment UI
+```
+
