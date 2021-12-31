@@ -52,36 +52,36 @@
 ```
                                                   List Of Figures
 ```
-Figure 1: Class Diagram
-Figure 2: Sign Up Activity Diagram
-Figure 3: Login Activity Diagram
-Figure 4: Profile Management Activity Diagram
-Figure 5: Product Selection Activity Diagram
-Figure 6: Give An Order Activity Diagram
-Figure 7: Show Status Activity Diagram
-Figure 8: Approval View  Activity Diagram
-Figure 9: Profile Management Activity Diagram
-Figure 10: Splash Screen UI 
-Figure 11: Home UI
-Figure 12: Unknown User Hamburger Menu UI 
-Figure 13: Registered User Hamburger Menu UI
-Figure 14: Login UI
-Figure 15: Register UI
-Figure 16: Catalog For Clothe Type UI
-Figure 17: Catalog For Model UI
-Figure 18: Examination UI
-Figure 19: Shopping Cart UI
-Figure 20: Payment UI
-Figure 21: AR UI
-Figure 22: Costumer Edit Profile UI
-Figure 23: Employee Home UI
-Figure 24: Previous Orders UI
-Figure 25: Employee Edit Profile UI
-Figure 26: Customer Sequence Diagram
-Figure 27: Employee Sequence Diagram
-Figure 28: Employee Sequence Diagram (continued)
-Figure 29: ER Diagram
-Figure 30: No-SQL Diagram
+* Figure 1: Class Diagram
+* Figure 2: Sign Up Activity Diagram
+* Figure 3: Login Activity Diagram
+* Figure 4: Profile Management Activity Diagram
+* Figure 5: Product Selection Activity Diagram
+* Figure 6: Give An Order Activity Diagram
+* Figure 7: Show Status Activity Diagram
+* Figure 8: Approval View  Activity Diagram
+* Figure 9: Profile Management Activity Diagram
+* Figure 10: Splash Screen UI 
+* Figure 11: Home UI
+* Figure 12: Unknown User Hamburger Menu UI 
+* Figure 13: Registered User Hamburger Menu UI
+* Figure 14: Login UI
+* Figure 15: Register UI
+* Figure 16: Catalog For Clothe Type UI
+* Figure 17: Catalog For Model UI
+* Figure 18: Examination UI
+* Figure 19: Shopping Cart UI
+* Figure 20: Payment UI
+* Figure 21: AR UI
+* Figure 22: Costumer Edit Profile UI
+* Figure 23: Employee Home UI
+* Figure 24: Previous Orders UI
+* Figure 25: Employee Edit Profile UI
+* Figure 26: Customer Sequence Diagram
+* Figure 27: Employee Sequence Diagram
+* Figure 28: Employee Sequence Diagram (continued)
+* Figure 29: ER Diagram
+* Figure 30: No-SQL Diagram
 
 
 
