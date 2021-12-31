@@ -103,6 +103,8 @@ Users enter the required information into the system and register on the screen 
 ```
                   Figure 3 : Login Activity Diagram
 ```
+In order for users to log in to the application, they must enter their email and password information on the account they are registered with.If they successfully pass the reCaptcha application, which proves that they are not robots after typing the information, and if their information is correct, they will be logged into the system.
+
 ##### 2.2.1.3 Profile Management
 ![ProfileManagement](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ProfileManagementActivity.png)
 ```
