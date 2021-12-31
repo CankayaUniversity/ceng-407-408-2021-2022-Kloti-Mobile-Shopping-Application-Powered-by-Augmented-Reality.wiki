@@ -34,7 +34,7 @@ Since this application will be developed for use on Android and Apple devices, t
 #### 5.2.1.1 Splash Screen
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/SplashScreen.PNG)
 ```
-                  **Figure x** : Splash Screen UI 
+                  Figure x : Splash Screen UI 
 ```
 #### 5.2.1.2 Costumer Home Page & Company Catalog Page
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/UserMainPage&CompanyCatalog.PNG)
@@ -45,4 +45,16 @@ Since this application will be developed for use on Android and Apple devices, t
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/HamburgerMenuForUnknownUser.PNG)
 ```
                   Figure x : Unknown User Hamburger Menu UI 
+```
+
+#### 5.2.1.4 Hamburger Menu For Registered User
+![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/HamburgerMenuForRegisteredUser.PNG)
+```
+                  Figure x : Registered User Hamburger Menu UI 
+```
+
+#### 5.2.1.5 Login Page
+![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/LoginPage.PNG)
+```
+                  Figure x : Login UI 
 ```
