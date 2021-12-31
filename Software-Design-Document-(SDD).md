@@ -153,6 +153,7 @@ Customers can view and edit their profile after logging into the app.Customers c
 ```
                   Figure 5 : Product Selection Activity Diagram
 ```
+
 ##### 2.2.1.5 Give An Order
 ![GiveAnOrder](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/GıveAnOrderActivity.png)
 ```
