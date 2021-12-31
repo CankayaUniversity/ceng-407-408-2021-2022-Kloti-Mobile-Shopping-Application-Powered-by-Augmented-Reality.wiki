@@ -115,3 +115,21 @@ Since this application will be developed for use on Android and Apple devices, t
                   Figure x : Costumer Edit Profile UI
 ```
 
+#### 5.2.1.14 Employee Home Page
+![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/EmployeeMainPage.PNG)
+```
+                  Figure x : Employee Home UI
+```
+
+#### 5.2.1.15 Employee Previous OrdersPage
+![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/EmployeePreviousOrders.PNG)
+```
+                  Figure x : Previous Orders UI
+```
+
+#### 5.2.1.16 Employee Edit Profile Page
+![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/EmployeeEditProfile.PNG)
+```
+                  Figure x : Employee Edit Profile UI
+```
+
