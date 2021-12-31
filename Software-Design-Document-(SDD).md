@@ -1,11 +1,11 @@
 # Table Of Contents
-1. INTRODUCTION
+## 1. INTRODUCTION
 >* ### 1.1 Purpose
 >* ### 1.2 Scope
 >* ### 1.3 Definitions And Acronyms, Abbreviations
 >* ### 1.4 References
 >* ### 1.5 Overview
-2. DESIGN APPROACH AND CONSTRAINTS
+## 2. DESIGN APPROACH AND CONSTRAINTS
 >* ### 2.1 Class Diagram
 >* ### 2.2 Activity Diagrams
 >* #### 2.2.1 Customer Activity Diagram
@@ -17,12 +17,12 @@
 >* #### 2.2.2 Employee Activity Diagram
 >* ### 2.3 Used Drawing Tools
 >* ### 2.4 Constraints And Expectations
-3. ARCHITECTURE DESIGN
+## 3. ARCHITECTURE DESIGN
 >* ### 3.1 Software Architecture
 >* ### 3.2 Hardware Architecture
-4.SYSTEM INTERFACES
+## 4. SYSTEM INTERFACES
 >* ### 4.1 External System Interfaces
-5. USER INTERFACE DESIGN
+## 5. USER INTERFACE DESIGN
 >* ### 5.1 Navigation
 >* ### 5.2 Screen Definitions
 >* #### 5.2.1 Page Descriptions
@@ -42,11 +42,11 @@
 >* ##### 5.2.1.14 Employee Home Page
 >* ##### 5.2.1.15 Employee Previous Orders Page
 >* ##### 5.2.1.16 Employee Edit Profile Page
-6.PROCESS DESIGN
+## 6.PROCESS DESIGN
 >* ### 6.1 Sequence Diagrams
 >* #### 6.1.1 Customer Sequence Diagram
 >* #### 6.1.2 Employee Sequence Diagram
-7.DATABASE DESIGN
+## 7.DATABASE DESIGN
 >* ### 7.1 ER Diagram
 
 
