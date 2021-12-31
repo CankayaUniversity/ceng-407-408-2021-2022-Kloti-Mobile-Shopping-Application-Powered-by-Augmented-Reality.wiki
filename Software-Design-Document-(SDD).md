@@ -49,7 +49,12 @@
 ## 7.DATABASE DESIGN
 >* ### 7.1 ER Diagram
 
-
+```
+                                                           List Of Figures
+```
+Figure 1:
+Figure 1:
+Figure 1:
 
 
 ## 1. INTRODUCTION 
