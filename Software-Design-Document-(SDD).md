@@ -2,7 +2,17 @@
 
 
 
-## 1. INTRODUCTION
+## 1. INTRODUCTION 
+This document describes how the project will appear visually in the user interface and the detailed architecture of the project.
+
+### 1.1 Purpose
+The purpose of this document is to provide detailed information about the architecture and visual design of the mobile shopping application we call "Kloti".With this mobile application project, people will be able to shop for clothes on their mobile phones whenever and wherever they want, and even try on clothes using their cameras. Thus, they will profit from both time and shopping fatigue.
+
+### 1.2 Scope
+All the features of this application, which allows people to try on the clothes they want to buy while shopping online, are detailed in the rest of the document.These features are explained more clearly using the Activity Diagram, Sequence Diagram, ER Diagram, No-SQL Data Model Diagram, Class Diagram and the visuals of the user interface. 
+
+### 1.3 Definitions and Acronyms, Abbreviations
+![Definitions and Acronyms, Abbreviations](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/de.PNG)
 
 
 
@@ -20,5 +30,5 @@ Since this application will be developed for use on Android and Apple devices, t
 #### 5.2.1.1 Splash Screen
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/SplashScreen.PNG)
 ```
-                  **Figure x**: Splash Screen UI 
+                  ** Figure x **: Splash Screen UI 
 ```
