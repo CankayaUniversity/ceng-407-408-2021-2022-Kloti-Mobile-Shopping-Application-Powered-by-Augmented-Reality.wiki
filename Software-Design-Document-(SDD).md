@@ -14,7 +14,10 @@ All the features of this application, which allows people to try on the clothes 
 ### 1.3 Definitions and Acronyms, Abbreviations
 ![Definitions and Acronyms, Abbreviations](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/de.PNG)
 
+### 1.4 References 
 
+[1] "Draw.io" [Online]. Available: https://app.diagrams.net/. [Accessed: 31 December 2021].
+[2] "Adobe XD" [Online]. Available: https://www.adobe.com/tr/products/xd.html [Accessed: 31 December 2021].
 
 
 ## 4. SYSTEM INTERFACES
