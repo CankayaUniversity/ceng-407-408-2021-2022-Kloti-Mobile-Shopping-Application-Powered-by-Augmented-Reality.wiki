@@ -103,3 +103,15 @@ Since this application will be developed for use on Android and Apple devices, t
                   Figure x : Payment UI
 ```
 
+#### 5.2.1.12 Costumer AR Camera
+![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ARCamera.PNG)
+```
+                  Figure x : AR UI
+```
+
+#### 5.2.1.13 Costumer Edit Profile Page
+![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/UserEditProfile.PNG)
+```
+                  Figure x : Costumer Edit Profile UI
+```
+
