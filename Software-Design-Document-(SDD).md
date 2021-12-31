@@ -22,7 +22,12 @@ All the features of this application, which allows people to try on the clothes 
 
 ### 1.5 Overview
 * Chapter 1 is an introduction to the software design description document about "Kloti". 
-
+* Chapter 2 is 
+* Chapter 3 is
+* Chapter 4 is the description of system interfaces. 
+* Chapter 5 is the visuals and explanations of the user interface. 
+* Chapter 6 is
+* Chapter 7 is
 
 ## 4. SYSTEM INTERFACES
 ### 4.1 External System Interfaces
