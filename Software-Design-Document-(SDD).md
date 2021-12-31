@@ -22,12 +22,12 @@ All the features of this application, which allows people to try on the clothes 
 
 ### 1.5 Overview
 * Chapter 1 is an introduction to the software design description document about "Kloti". 
-* Chapter 2 is 
-* Chapter 3 is
+* Chapter 2 is explain the approaches, constraints, class and activity diagram.
+* Chapter 3 is explain the architectural structure. 
 * Chapter 4 is the description of system interfaces. 
 * Chapter 5 is the visuals and explanations of the user interface. 
-* Chapter 6 is
-* Chapter 7 is
+* Chapter 6 contains a sequence diagram that explains how objects interact with each other.
+* Chapter 7 contains ER and No-SQL diagram explaining database design.
 
 ## 4. SYSTEM INTERFACES
 ### 4.1 External System Interfaces
