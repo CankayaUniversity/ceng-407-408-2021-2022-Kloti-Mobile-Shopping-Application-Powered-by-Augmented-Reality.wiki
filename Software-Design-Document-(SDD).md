@@ -153,13 +153,15 @@ Customers can view and edit their profile after logging into the app.Customers c
 ```
                   Figure 5 : Product Selection Activity Diagram
 ```
+After logging into the application, the customer selects the catalog and the product belonging to that catalogue. The product to be purchased can be tried using the phone camera with AR or the order can be placed directly without trying it. Also, the order can be canceled at any time. 
 
 ##### 2.2.1.5 Give An Order
 ![GiveAnOrder](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/GıveAnOrderActivity.png)
 ```
                   Figure 6 : Give An Order Activity Diagram
 ```
-
+After logging into the application, the user can add the product to the shopping cart, then edit this cart or select an address directly without editing.If the user chooses an address, their order can be confirmed or canceled after choosing to pay cash. Also, the user can return and edit the shopping cart after confirming the order. 
+ 
 ### 2.2.2 Employee Activity Diagram
 
 ##### 2.2.2.1 Show Status
