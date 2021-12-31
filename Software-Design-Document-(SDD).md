@@ -103,6 +103,8 @@ All the features of this application, which allows people to try on the clothes 
 
 [2] "Adobe XD" [Online]. Available: https://www.adobe.com/tr/products/xd.html [Accessed: 31 December 2021].
 
+[3] "Visual Paradigm" [Online]. Available: https://online.visual-paradigm.com/drive/#diagramlist:proj=0&dashboard [Accessed: 31 December 2021].
+
 ### 1.5 Overview
 * Chapter 1 is an introduction to the software design description document about "Kloti". 
 * Chapter 2 is explain the approaches, constraints, class and activity diagram.
@@ -184,8 +186,15 @@ After the employee logs into the application, she sees the orders that need to b
                   Figure 9 :  Profile Management Activity Diagram
 ```
 After logging into the application, users can click the edit profile button from the main menu and change the information they want to change from the page that opens.
+
 ### 2.3 Used Drawing Tools 
+"app.diagrams.net"[1] is used for Customer Activity & Sequence Diagram and database design diagrams.
+"Adobe XD"[2] is used for user interface designs. 
+"Visual Paradigm"[3] is used for Employee Activity & Sequence Diagram.
+
 ### 2.4 Constraints And Expectations
+
+## 3.Architecture 
 
 ## 4. SYSTEM INTERFACES
 ### 4.1 External System Interfaces
