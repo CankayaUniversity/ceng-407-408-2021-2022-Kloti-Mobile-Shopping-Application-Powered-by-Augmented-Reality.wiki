@@ -20,6 +20,9 @@ All the features of this application, which allows people to try on the clothes 
 
 [2] "Adobe XD" [Online]. Available: https://www.adobe.com/tr/products/xd.html [Accessed: 31 December 2021].
 
+### 1.5 Overview
+* Chapter 1 is an introduction to the software design description document about "Kloti". 
+
 
 ## 4. SYSTEM INTERFACES
 ### 4.1 External System Interfaces
