@@ -39,14 +39,29 @@ All the features of this application, which allows people to try on the clothes 
 
 ##### 2.2.1.1 Sign Up 
 ![SignUpActivity](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/SıgnUpActivity.png)
+```
+                  Figure 1 : Sign Up Activity Diagram
+```
 ##### 2.2.1.2 Login 
 ![Login](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/LoginActivity.png)
+```
+                  Figure 2 : Login Activity Diagram
+```
 ##### 2.2.1.3 Profile Management
 ![ProfileManagement](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ProfileManagementActivity.png)
+```
+                  Figure 3 : Profile Management Activity Diagram
+```
 ##### 2.2.1.4 Product Selection
 ![ProductSelection](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ProductSelectionActivity.png)
+```
+                  Figure 4 : Product Selection Activity Diagram
+```
 ##### 2.2.1.5 Give An Order
 ![GiveAnOrder](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/GıveAnOrderActivity.png)
+```
+                  Figure 5 : Give An Order Activity Diagram
+```
 
 ### 2.2.2 Employee Activity Diagram 
 ### 2.3 Used Drawing Tools 
@@ -156,3 +171,12 @@ Since this application will be developed for use on Android and Apple devices, t
                   Figure x : Employee Edit Profile UI
 ```
 
+## 6.Process Design 
+
+### 6.1 Sequence Diagrams
+
+#### 6.1.1 Customer Sequence Diagram
+![CustomerSequence](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/customerseq%20(1).png)
+```
+                  Figure x : Customer Sequence Diagram
+```
