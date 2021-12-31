@@ -143,6 +143,8 @@ In order for users to log in to the application, they must enter their email and
 ```
                   Figure 4 : Profile Management Activity Diagram
 ```
+Customers can view and edit their profile after logging into the app.Customers can change the information they want to change (password, address, phone number) from the edit profile section of the page that appears. 
+
 ##### 2.2.1.4 Product Selection
 ![ProductSelection](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ProductSelectionActivity.png)
 ```
