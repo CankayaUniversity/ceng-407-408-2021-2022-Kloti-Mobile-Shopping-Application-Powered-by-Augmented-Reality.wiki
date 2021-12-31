@@ -120,6 +120,9 @@ All the features of this application, which allows people to try on the clothes 
 ```
                   Figure 1 : Class Diagram
 ```
+Since Customer and Employee have some common features, they are inherited from User class and have their own functions.
+In the order class, the date of the delivery of the order, the id number of the order, the condition of the order and the address to which the order will be delivered are kept. Since the customer is the orderer, it is related to the order class, and since the employee is the deliverer of the order, it is related to the order class. Also, since the order includes products, the order class includes the products class. In the shopping card class, the id number of the card is kept. In the cash payment class, the id number of the payment is kept, and in the shopping cart item class, the value of the itemid and cost are kept. These classes are linked to the order class, since the customer chooses the payment transaction type at the time of placing the order and the customer will see the total amount to be paid at the time of ordering. The products class holds the color, type, name, price, and information about the product, and the catalog class holds the type of the catalog, the category, and the brand class holds the id and name of the brand. Since there are products and brands in the catalog, catalog class includes products and brands.
+
 ### 2.2 Activity Diagrams
 
 #### 2.2.1 Customer Activity Diagram
