@@ -73,3 +73,15 @@ Since this application will be developed for use on Android and Apple devices, t
 ```
                   Figure x : Catalog For Clothe Type UI 
 ```
+
+#### 5.2.1.8 Catalog For Models Page
+![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/CatalogForModels.PNG)
+```
+                  Figure x : Catalog For Model UI 
+```
+
+#### 5.2.1.9 Cloth Examination Page & Try Button
+![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ClothExaminationPageAndTryButton.PNG)
+```
+                  Figure x : Examination UI 
+```
