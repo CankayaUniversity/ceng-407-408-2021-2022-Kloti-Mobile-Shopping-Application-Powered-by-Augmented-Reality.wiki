@@ -180,3 +180,15 @@ Since this application will be developed for use on Android and Apple devices, t
 ```
                   Figure x : Customer Sequence Diagram
 ```
+
+### 6.1.2 Employee Sequence Diagram
+![EmployeeSequence]()
+```
+                  Figure x : Employee Sequence Diagram
+```
+## 7.Database Design 
+### 7.1 ER Diagram
+![ERDiagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ERDiagram.png)
+```
+                  Figure x : ER Diagram
+```
