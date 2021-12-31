@@ -37,6 +37,16 @@ All the features of this application, which allows people to try on the clothes 
 
 #### 2.2.1 Customer Activity Diagram
 
+##### 2.2.1.1 Sign Up 
+![SignUpActivity](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/SıgnUpActivity.png)
+##### 2.2.1.2 Login 
+![Login](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/LoginActivity.png)
+##### 2.2.1.3 Profile Management
+![ProfileManagement](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ProfileManagementActivity.png)
+##### 2.2.1.4 Product Selection
+![ProductSelection](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ProductSelectionActivity.png)
+##### 2.2.1.5 Give An Order
+![GiveAnOrder](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/GıveAnOrderActivity.png)
 
 ### 2.2.2 Employee Activity Diagram 
 ### 2.3 Used Drawing Tools 
