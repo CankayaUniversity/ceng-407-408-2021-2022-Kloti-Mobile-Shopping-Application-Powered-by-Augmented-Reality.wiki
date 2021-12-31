@@ -36,3 +36,13 @@ Since this application will be developed for use on Android and Apple devices, t
 ```
                   **Figure x** : Splash Screen UI 
 ```
+#### 5.2.1.2 Costumer Home Page & Company Catalog Page
+![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/UserMainPage&CompanyCatalog.PNG)
+```
+                  Figure x : Home UI 
+```
+#### 5.2.1.3 Hamburger Menu For Unknown User
+![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/HamburgerMenuForUnknownUser.PNG)
+```
+                  Figure x : Unknown User Hamburger Menu UI 
+```
