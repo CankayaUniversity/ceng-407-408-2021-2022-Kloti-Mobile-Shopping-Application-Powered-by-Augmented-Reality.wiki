@@ -5,7 +5,7 @@
 >* ### 1.3 Definitions And Acronyms, Abbreviations
 >* ### 1.4 References
 >* ### 1.5 Overview
-## 2. DESIGN APPROACH AND CONSTRAINTS
+## 2. DESIGN APPROACH 
 >* ### 2.1 Class Diagram
 >* ### 2.2 Activity Diagrams
 >* #### 2.2.1 Customer Activity Diagram
@@ -16,7 +16,6 @@
 >* ##### 2.2.1.5 Give An Order
 >* #### 2.2.2 Employee Activity Diagram
 >* ### 2.3 Used Drawing Tools
->* ### 2.4 Constraints And Expectations
 ## 3. ARCHITECTURE DESIGN
 >* ### 3.1 Software Architecture
 >* ### 3.2 Hardware Architecture
@@ -114,7 +113,7 @@ All the features of this application, which allows people to try on the clothes 
 * Chapter 6 contains a sequence diagram that explains how objects interact with each other.
 * Chapter 7 contains ER and No-SQL diagram explaining database design.
 
-## 2.Design Approach And Constraints 
+## 2.Design Approach 
 
 ### 2.1 Class Diagram
 
@@ -191,8 +190,6 @@ After logging into the application, users can click the edit profile button from
 "app.diagrams.net"[1] is used for Customer Activity & Sequence Diagram and database design diagrams.
 "Adobe XD"[2] is used for user interface designs. 
 "Visual Paradigm"[3] is used for Employee Activity & Sequence Diagram.
-
-### 2.4 Constraints And Expectations
 
 ## 3.Architecture 
 
