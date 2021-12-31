@@ -18,3 +18,4 @@ Since this application will be developed for use on Android and Apple devices, t
 ## 5.2 Screen Definitions
 ### 5.2.1 Page descriptions
 #### 5.2.1.1 Home Page For Costumer
+![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/UserMainPage&CompanyCatalog.PNG)
