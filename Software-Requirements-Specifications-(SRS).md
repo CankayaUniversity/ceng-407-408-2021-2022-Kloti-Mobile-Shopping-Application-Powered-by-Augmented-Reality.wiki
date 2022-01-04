@@ -31,6 +31,24 @@
 >* * [3.6.5 Security](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#365-security)
 >* * [3.6.6 Maintainability](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Software-Requirements-Specifications-(SRS)#366-maintainability)
 
+```
+                                                  LIST OF FIGURES
+```
+* Figure 1: Product Functions-Register
+* Figure 2: Product Functions-Login
+* Figure 3: Product Functions-Shopping Cart
+* Figure 4: Product Functions-Edit Profile
+* Figure 5: Product Functions-Catalog
+* Figure 6: Product Functions-Employee Login
+* Figure 7: Product Functions-Order Accept
+* Figure 8: Product Functions-Google Maps
+* Figure 9: Product Functions-Employee Edit Profile
+* Figure 10: Product Functions-Activity Status
+* Figure 11: Product Functions-Previous Orders
+* Figure 12: Customer Use Case
+* Figure 13: Employee Use Case
+
+
 ## 1. INTRODUCTION 
 The purpose of this document is to describe the shopping application called Kloti. This application aims that customers who will use the application can easily access the clothes (products) they want by minimizing the time they will spend for shopping in the place or time they want, and try these products with their cameras. This document describes the requirements of the project in detail. With SRS, how users and employees interact with the application is explained visually. 
  
