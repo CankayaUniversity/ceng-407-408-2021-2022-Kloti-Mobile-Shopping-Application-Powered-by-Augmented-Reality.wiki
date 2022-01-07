@@ -386,7 +386,7 @@ Taking into account the demands of the users, the application can be updated and
 
 
 # 4. SOFTWARE DESIGN DESCRIPTION DOCUMENT (SDD)
-## 1. INTRODUCTION 
+## 4.1 INTRODUCTION 
 This document describes how the project will appear visually in the user interface and the detailed architecture of the project.
 
 ### 1.1 Purpose
@@ -415,9 +415,9 @@ All the features of this application, which allows people to try on the clothes 
 * Chapter 6 contains a sequence diagram that explains how objects interact with each other.
 * Chapter 7 contains ER and No-SQL diagram explaining database design.
 
-## 2.Design Approach 
+## 4.2 Design Approach 
 
-### 2.1 Class Diagram
+### 4.2.1 Class Diagram
 
 ![ClassDiagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/class_diagram.png)
 ```
