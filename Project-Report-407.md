@@ -304,7 +304,7 @@ Customer diagram shows the actions that the customer can perform while using the
 
 **8.** The customer can log out of the account at any time.
 
-#### 3.2.2 Employee Use Case
+#### 3.3.2.2 Employee Use Case
 
 **Use Case:**
 
@@ -345,38 +345,38 @@ The Employee diagram explains the operations Employee can perform Login,Profile 
 6. Employees can logout in the system.
 6.1 If employees click the logout button in the main menu employees logout system.
 
-### 3.3.1 Performance Requirements
+### 3.3.3 Performance Requirements
 
 There are no version restrictions for iOS users. For Android users, a mobile phone or tablet with at least Android 11.0 is required.
 
-### 3.3.2 Security Requirements
+### 3.3.4 Security Requirements
 
 We aim to take care to protect the personal information of all users registered in our application. Only the developers of the application will have access to the home addresses, phone numbers and e-mail addresses of the users. In addition, our application does not accept easy-to-guess passwords to keep users' accounts safe.
 
-### 3.3.3 Design Constraints
+### 3.3.5 Design Constraints
 
 This application is designed so that customers can try the products they want to buy while shopping online.It is also aimed to be a source of income for people who want to earn money by being a courier.
 An internet connection is required to use the application.
 
-### 3.3.4 Software System Attributes 
+### 3.3.6 Software System Attributes 
 
-#### 3.3.4.1 Portability
+#### 3.3.6.1 Portability
 
 This application can be used on mobile phones and tablets with both Android and IOS operating systems, so users must download the application from Google Play Store and App Store to use the application.
 
-#### 3.3.4.2 Performance 
+#### 3.3.6.2 Performance 
 
 It is planned that the user will be able to use the application for a long time.
 
-#### 3.3.4.3 Adaptability
+#### 3.3.6.3 Adaptability
 
 It is important that the application is updated every season because clothing brands offer their new products for sale at the beginning of the season.
 
-#### 3.3.4.4 Reliability
+#### 3.3.6.4 Reliability
 
 Customers will be able to return the clothes they purchased within 15 days when they encounter a problem.
 
-#### 3.3.4.5 Security
+#### 3.3.6.5 Security
 
 Captcha Verification will be used while users are logging in, thus verifying that the user trying to login is human.
 
