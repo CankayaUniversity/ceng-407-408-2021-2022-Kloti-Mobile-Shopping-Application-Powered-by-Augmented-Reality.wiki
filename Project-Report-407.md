@@ -398,15 +398,7 @@ All the features of this application, which allows people to try on the clothes 
 ### 4.1.3 Definitions and Acronyms, Abbreviations
 ![Definitions and Acronyms, Abbreviations](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/de.PNG)
 
-### 4.1.4 References 
-
-[1] "Draw.io" [Online]. Available: https://app.diagrams.net/. [Accessed: 31 December 2021].
-
-[2] "Adobe XD" [Online]. Available: https://www.adobe.com/tr/products/xd.html [Accessed: 31 December 2021].
-
-[3] "Visual Paradigm" [Online]. Available: https://online.visual-paradigm.com/drive/#diagramlist:proj=0&dashboard [Accessed: 31 December 2021].
-
-### 4.1.5 Overview
+### 4.1.4 Overview
 * Chapter 1 is an introduction to the software design description document about "Kloti". 
 * Chapter 2 is explain the approaches, constraints, class and activity diagram.
 * Chapter 3 is explain the architectural structure. 
@@ -426,62 +418,62 @@ All the features of this application, which allows people to try on the clothes 
 Since Customer and Employee have some common features, they are inherited from User class and have their own functions.
 In the order class, the date of the delivery of the order, the id number of the order, the condition of the order and the address to which the order will be delivered are kept. Since the customer is the orderer, it is related to the order class, and since the employee is the deliverer of the order, it is related to the order class. Also, since the order includes products, the order class includes the products class. In the shopping card class, the id number of the card is kept. In the cash payment class, the id number of the payment is kept, and in the shopping cart item class, the value of the itemid and cost are kept. These classes are linked to the order class, since the customer chooses the payment transaction type at the time of placing the order and the customer will see the total amount to be paid at the time of ordering. The products class holds the color, type, name, price, and information about the product, and the catalog class holds the type of the catalog, the category, and the brand class holds the id and name of the brand. Since there are products and brands in the catalog, catalog class includes products and brands.
 
-### 4.2 Activity Diagrams
+### 4.2.2 Activity Diagrams
 
-#### 4.2.1 Customer Activity Diagram
+#### 4.2.2.1 Customer Activity Diagram
 
-##### 4.2.1.1 Sign Up 
+##### 4.2.2.1.1 Sign Up 
 ![SignUpActivity](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/SıgnUpActivity.png)
 ```
                   Figure 2 : Sign Up Activity Diagram
 ```
 Users enter the required information into the system and register on the screen that appears in front of them. 
 
-##### 4.2.1.2 Login 
+##### 4.2.2.1.2 Login 
 ![Login](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/LoginActivity.png)
 ```
                   Figure 3 : Login Activity Diagram
 ```
 In order for users to log in to the application, they must enter their email and password information on the account they are registered with.If they successfully pass the reCaptcha application, which proves that they are not robots after typing the information, and if their information is correct, they will be logged into the system.
 
-##### 4.2.1.3 Profile Management
+##### 4.2.2.1.3 Profile Management
 ![ProfileManagement](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ProfileManagementActivity.png)
 ```
                   Figure 4 : Profile Management Activity Diagram
 ```
 Customers can view and edit their profile after logging into the app.Customers can change the information they want to change (password, address, phone number) from the edit profile section of the page that appears. 
 
-##### 4.2.1.4 Product Selection
+##### 4.2.2.1.4 Product Selection
 ![ProductSelection](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ProductSelectionActivity.png)
 ```
                   Figure 5 : Product Selection Activity Diagram
 ```
 After logging into the application, the customer selects the catalog and the product belonging to that catalogue. The product to be purchased can be tried using the phone camera with AR or the order can be placed directly without trying it. Also, the order can be canceled at any time. 
 
-##### 4.2.1.5 Give An Order
+##### 4.2.2.1.5 Give An Order
 ![GiveAnOrder](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/GıveAnOrderActivity.png)
 ```
                   Figure 6 : Give An Order Activity Diagram
 ```
 After logging into the application, the user can add the product to the shopping cart, then edit this cart or select an address directly without editing.If the user chooses an address, their order can be confirmed or canceled after choosing to pay cash. Also, the user can return and edit the shopping cart after confirming the order. 
  
-### 4.2.2 Employee Activity Diagram
+### 4.2.2.2 Employee Activity Diagram
 
-##### 4.2.2.1 Show Status
+##### 4.2.2.2.1 Show Status
 ![GiveAnOrder](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/show_status.png)
 ```
                   Figure 7 : Show Status Activity Diagram
 ```
 If the employee has delivered the product to the customer, employee logs in to the application, clicks the  statu of order button from the main menu, selects the order he delivered from the screen that appears, then selects the day and time he delivered and saves this information.
 
-##### 4.2.2.2 Approval & View 
+##### 4.2.2.2.2 Approval & View 
 ![GiveAnOrder](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/approval_3.png)
 ```
                   Figure 8 : Approval View  Activity Diagram
 ```
 After the employee logs into the application, she sees the orders that need to be delivered and clicks the confirm button next to the order to confirm the order she wants to deliver, then she sees the details of the order.
 
-##### 4.2.2.3 Profile Management
+##### 4.2.2.2.3 Profile Management
 ![GiveAnOrder](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/EMPLOYEE_PROFIL_MANAGMENT.png)
 ```
                   Figure 9 :  Profile Management Activity Diagram
@@ -607,7 +599,7 @@ Since this application will be developed for use on Android and Apple devices, t
                   Figure 25 : Employee Edit Profile UI
 ```
 
-## 4.6.Process Design 
+## 4.6 Process Design 
 
 ### 4.6.1 Sequence Diagrams
 
@@ -644,3 +636,28 @@ We created LR, SRS and SDD documents for the project we will do in Ceng 407 clas
 
 
 # 6. REFERENCES
+[1] https://medium.com/flutter-community/what-makes-flutter-such-a-powerful-popular-sdk-85cb550935b8#:~:text=The%20one%20feature%20of%20Flutter,multiple%20codes%20for%20different%20platforms.
+
+[2] Aakanksha Tashildar, Nisha Shah, Rushabh Gala, Trishul Giri, Pranali Chavhan. APPLICATION DEVELOPMENT USING FLUTTER. 4SPPU, Department of Computer Engineering, Vishwakarma Institute of Information Technology, Pune, Maharashtra, India, 2020.
+
+[3] Kuinam J. Kim , Hye-Young Kim. Information Science and Applications. ICISA, 2019 .
+
+[4] P.K.V Jayananda ,D.H.D. Seneviratne , Dodampege L.N, Lakshani A.M.B , Pradeep Abeygunawardhana. Augmented Reality Based Smart Supermarket System with Indoor Navigation using Beacon Technology (Easy Shopping Android Mobile App).Department of Information Technology,Sri Lanka Institute of Information Technology , 2018.
+
+[5] Philipp A. Rauschnabel, Reto Felix , Chris Hinsch. Augmented reality marketing: How mobile AR-apps can improve brands through inspiration, 2019.
+
+[6] https://dart.dev/overview
+
+[7] Vedat Can Ak. Implementation Of An Application Using Augmented Reality Environment.Master’s thesis,Yaşar University,2018.
+
+[8] Sanni Siltanen.Theory and applications of marker-based augmented reality,Espoo,2012.
+
+[9] Selcen Ozturkcan.Service innovation: Using augmented reality in the IKEA Place app.Journal of Information Technology Teaching Cases,2020.
+
+[10] Gazi Erkan Bostancı. User Tracking Methods for Augmented Reality Applications in Cultural Heritage. School of Computer Science and Electronic Engineering University of Essex, 2013.
+
+[11] "Draw.io" [Online]. Available: https://app.diagrams.net/. [Accessed: 31 December 2021].
+
+[12] "Adobe XD" [Online]. Available: https://www.adobe.com/tr/products/xd.html [Accessed: 31 December 2021].
+
+[13] "Visual Paradigm" [Online]. Available: https://online.visual-paradigm.com/drive/#diagramlist:proj=0&dashboard [Accessed: 31 December 2021].
