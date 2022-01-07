@@ -144,13 +144,13 @@ As for the "Product Trial Process", which is another problem, customers will be 
 ## 3.2 OVERALL DESCRIPTION
 In this section, the components needed by the application and the basics of the application are explained in detail.
 
-### 2.1 Product Perspective
+### 3.2.1 Product Perspective
 Kloti, the mobile shopping application, aims to enable its users to buy the clothes they want from their mobile phones easily and by trying the product with AR software. Our product will serve 2 different types of users. The first of these is the customer (the person who will buy the product) and the second is the courier (the person who will deliver the product to the customer). There will be two different interfaces for these two cases.     
 
-### 2.2 Memory Constraints
+### 3.2.2 Memory Constraints
 Since not much data will be kept in the mobile application, a ram of 100 MB will be needed. Also, the application will need at least 200 MB of free space.
 
-### 2.3 Operations
+### 3.2.3 Operations
 
 Users are divided into two as customer and employee, and different functions are allowed for each user type. The operations that customers can see/perform at first will then be explained in detail, respectively, followed by the operations that employees can see/perform.
 
