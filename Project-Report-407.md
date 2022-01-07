@@ -640,4 +640,7 @@ Since this application will be developed for use on Android and Apple devices, t
 ```
 
 # 5. CONCLUSION
+We created LR, SRS and SDD documents for the project we will do in Ceng 407 class. We did a literature review for our project in the LR document. In the SRS documentation, we talked about the operations that users can do in the application and the systematic factors required to use the application. In the SDD documentation, we designed interfaces for users, explained how users can access and use the functions in the application from their screens, and designed various diagrams for these functions  and in this documentation, we designed various diagrams for the code part of our project. We are planning to realize our project in the CENG 408 course.
+
+
 # 6. REFERENCES
