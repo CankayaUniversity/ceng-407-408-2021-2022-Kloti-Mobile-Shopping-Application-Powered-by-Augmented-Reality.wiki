@@ -505,7 +505,7 @@ Any device with an IOS or Android operating system is sufficient.
 No external interfaces.
 
 ## 4.5 User Interface Design
-### 5.1 Navigation
+### 4.5.1 Navigation
 Since this application will be developed for use on Android and Apple devices, the application must be downloaded from the Play Store or App Store. The costumer and employee interfaces of the application will be discussed in more detail in section 5.2.
 
 ## 4.5.2 Screen Definitions
