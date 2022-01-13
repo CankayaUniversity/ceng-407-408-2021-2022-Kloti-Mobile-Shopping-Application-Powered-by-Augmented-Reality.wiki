@@ -186,24 +186,29 @@ Employees will be able to log in, order accept/reject, google maps, edit profile
 ### 3.2.4 Product Functions
 
 ![Register](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Customer_Register.PNG)
- 
+
+
 **Register:**  Allows users to register to the application. 
 
 ![Login](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Customer_Login.PNG)
+
 
 **Login:**  Allows users to log into their account in the app.
  
 ![ShoppingCart](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Customer_ShoppingCart.PNG)
 
+
 **Shopping Cart:** Users can add the selected clothes to the shopping cart before making the payment.
 
 ![EditProfile](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Customer_EditProfile.PNG)
+
 
 **Edit Profile:** Allows customers to edit their profile.
 
 ![Catalog](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Customer_Catalog.PNG)
 
 **Catalog:** The menu where customers can see the clothes.
+
 
 ![EmployeeLogin](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Employee_Login.PNG)
 
@@ -270,7 +275,7 @@ Users must be connected to the internet to use the application.
 **Diagram:**
 
 ![CustomerDiagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/CustomerDiagram.png)
-`Figure 1:Customer Use Case`
+`Figure 12:Customer Use Case`
 
 
 **Brief Description:**
@@ -321,7 +326,7 @@ Customer diagram shows the actions that the customer can perform while using the
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/EmployeeDiagram.png)
 
-`Figure 2:Employee Use Case`
+`Figure 13:Employee Use Case`
 
 **Brief Description:** 
 
@@ -415,7 +420,7 @@ All the features of this application, which allows people to try on the clothes 
 
 ![ClassDiagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/class_diagram.png)
 ```
-                  Figure 1 : Class Diagram
+                  Figure 14 : Class Diagram
 ```
 Since Customer and Employee have some common features, they are inherited from User class and have their own functions.
 In the order class, the date of the delivery of the order, the id number of the order, the condition of the order and the address to which the order will be delivered are kept. Since the customer is the orderer, it is related to the order class, and since the employee is the deliverer of the order, it is related to the order class. Also, since the order includes products, the order class includes the products class. In the shopping card class, the id number of the card is kept. In the cash payment class, the id number of the payment is kept, and in the shopping cart item class, the value of the itemid and cost are kept. These classes are linked to the order class, since the customer chooses the payment transaction type at the time of placing the order and the customer will see the total amount to be paid at the time of ordering. The products class holds the color, type, name, price, and information about the product, and the catalog class holds the type of the catalog, the category, and the brand class holds the id and name of the brand. Since there are products and brands in the catalog, catalog class includes products and brands.
@@ -427,35 +432,35 @@ In the order class, the date of the delivery of the order, the id number of the 
 ##### 4.2.2.1.1 Sign Up 
 ![SignUpActivity](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/SıgnUpActivity.png)
 ```
-                  Figure 2 : Sign Up Activity Diagram
+                  Figure 15 : Sign Up Activity Diagram
 ```
 Users enter the required information into the system and register on the screen that appears in front of them. 
 
 ##### 4.2.2.1.2 Login 
 ![Login](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/LoginActivity.png)
 ```
-                  Figure 3 : Login Activity Diagram
+                  Figure 16 : Login Activity Diagram
 ```
 In order for users to log in to the application, they must enter their email and password information on the account they are registered with.If they successfully pass the reCaptcha application, which proves that they are not robots after typing the information, and if their information is correct, they will be logged into the system.
 
 ##### 4.2.2.1.3 Profile Management
 ![ProfileManagement](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ProfileManagementActivity.png)
 ```
-                  Figure 4 : Profile Management Activity Diagram
+                  Figure 17 : Profile Management Activity Diagram
 ```
 Customers can view and edit their profile after logging into the app.Customers can change the information they want to change (password, address, phone number) from the edit profile section of the page that appears. 
 
 ##### 4.2.2.1.4 Product Selection
 ![ProductSelection](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ProductSelectionActivity.png)
 ```
-                  Figure 5 : Product Selection Activity Diagram
+                  Figure 18 : Product Selection Activity Diagram
 ```
 After logging into the application, the customer selects the catalog and the product belonging to that catalogue. The product to be purchased can be tried using the phone camera with AR or the order can be placed directly without trying it. Also, the order can be canceled at any time. 
 
 ##### 4.2.2.1.5 Give An Order
 ![GiveAnOrder](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/GıveAnOrderActivity.png)
 ```
-                  Figure 6 : Give An Order Activity Diagram
+                  Figure 19 : Give An Order Activity Diagram
 ```
 After logging into the application, the user can add the product to the shopping cart, then edit this cart or select an address directly without editing.If the user chooses an address, their order can be confirmed or canceled after choosing to pay cash. Also, the user can return and edit the shopping cart after confirming the order. 
  
@@ -464,21 +469,21 @@ After logging into the application, the user can add the product to the shopping
 ##### 4.2.2.2.1 Show Status
 ![GiveAnOrder](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/show_status.png)
 ```
-                  Figure 7 : Show Status Activity Diagram
+                  Figure 20 : Show Status Activity Diagram
 ```
 If the employee has delivered the product to the customer, employee logs in to the application, clicks the  statu of order button from the main menu, selects the order he delivered from the screen that appears, then selects the day and time he delivered and saves this information.
 
 ##### 4.2.2.2.2 Approval & View 
 ![GiveAnOrder](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/approval_3.png)
 ```
-                  Figure 8 : Approval View  Activity Diagram
+                  Figure 21 : Approval View  Activity Diagram
 ```
 After the employee logs into the application, she sees the orders that need to be delivered and clicks the confirm button next to the order to confirm the order she wants to deliver, then she sees the details of the order.
 
 ##### 4.2.2.2.3 Profile Management
 ![GiveAnOrder](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/EMPLOYEE_PROFIL_MANAGMENT.png)
 ```
-                  Figure 9 :  Profile Management Activity Diagram
+                  Figure 22 :  Profile Management Activity Diagram
 ```
 After logging into the application, users can click the edit profile button from the main menu and change the information they want to change from the page that opens.
 
@@ -510,95 +515,95 @@ Since this application will be developed for use on Android and Apple devices, t
 #### 4.5.2.1.1 Splash Screen
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/SplashScreen.PNG)
 ```
-                  Figure 10 : Splash Screen UI 
+                  Figure 23 : Splash Screen UI 
 ```
 #### 4.5.2.1.2 Costumer Home Page & Company Catalog Page
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/UserMainPage&CompanyCatalog.PNG)
 ```
-                  Figure 11 : Home UI 
+                  Figure 24 : Home UI 
 ```
 #### 4.5.2.1.3 Hamburger Menu For Unknown User
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/HamburgerMenuForUnknownUser.PNG)
 ```
-                  Figure 12 : Unknown User Hamburger Menu UI 
+                  Figure 25 : Unknown User Hamburger Menu UI 
 ```
 
 #### 4.5.2.1.4 Hamburger Menu For Registered User
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/HamburgerMenuForRegisteredUser.PNG)
 ```
-                  Figure 13 : Registered User Hamburger Menu UI 
+                  Figure 26 : Registered User Hamburger Menu UI 
 ```
 
 #### 4.5.2.1.5 Login Page
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/LoginPage.PNG)
 ```
-                  Figure 14 : Login UI 
+                  Figure 27 : Login UI 
 ```
 
 #### 4.5.2.1.6 Costumer Register Page
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/UserRegisterPage.PNG)
 ```
-                  Figure 15 : Register UI 
+                  Figure 28 : Register UI 
 ```
 
 #### 4.5.2.1.7 Catalog For Clothe Type Page
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/CatalogForClothType.PNG)
 ```
-                  Figure 16 : Catalog For Clothe Type UI 
+                  Figure 29 : Catalog For Clothe Type UI 
 ```
 
 #### 4.5.2.1.8 Catalog For Models Page
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/CatalogForModels.PNG)
 ```
-                  Figure 17 : Catalog For Model UI 
+                  Figure 30 : Catalog For Model UI 
 ```
 
 #### 4.5.2.1.9 Clothe Examination Page & Try Button
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ClothExaminationPageAndTryButton.PNG)
 ```
-                  Figure 18 : Examination UI 
+                  Figure 31 : Examination UI 
 ```
 
 #### 4.5.2.1.10 Costumer Shopping Cart Page
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/UserShoppingCart.PNG)
 ```
-                  Figure 19 : Shopping Cart UI 
+                  Figure 32 : Shopping Cart UI 
 ```
 
 #### 4.5.2.1.11 Catalog For Models Page
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/UserPaymentPage.PNG)
 ```
-                  Figure 20 : Payment UI
+                  Figure 33 : Payment UI
 ```
 
 #### 4.5.2.1.12 Costumer AR Camera
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ARCamera.PNG)
 ```
-                  Figure 21 : AR UI
+                  Figure 34 : AR UI
 ```
 
 #### 4.5.2.1.13 Costumer Edit Profile Page
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/UserEditProfile.PNG)
 ```
-                  Figure 22 : Costumer Edit Profile UI
+                  Figure 35 : Costumer Edit Profile UI
 ```
 
 #### 4.5.2.1.14 Employee Home Page
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/EmployeeMainPage.PNG)
 ```
-                  Figure 23 : Employee Home UI
+                  Figure 36 : Employee Home UI
 ```
 
 #### 4.5.2.1.15 Employee Previous Orders Page
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/EmployeePreviousOrders.PNG)
 ```
-                  Figure 24 : Previous Orders UI
+                  Figure 37 : Previous Orders UI
 ```
 
 #### 4.5.2.1.16 Employee Edit Profile Page
 ![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/EmployeeEditProfile.PNG)
 ```
-                  Figure 25 : Employee Edit Profile UI
+                  Figure 38 : Employee Edit Profile UI
 ```
 
 ## 4.6 Process Design 
@@ -608,29 +613,29 @@ Since this application will be developed for use on Android and Apple devices, t
 #### 4.6.1.1 Customer Sequence Diagram
 ![CustomerSequence](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/customerseq%20(1).png)
 ```
-                  Figure 26 : Customer Sequence Diagram
+                  Figure 39 : Customer Sequence Diagram
 ```
 
 ### 4.6.1.2 Employee Sequence Diagram
 ![EmployeeSequence](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Employee_sequence_diagram1.png)
 ```
-                  Figure 27 : Employee Sequence Diagram
+                  Figure 40 : Employee Sequence Diagram
 ```
 ![EmployeeSequence](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/Employee_Sequence_Diagram_2.png)
 ```
-                  Figure 28 : Employee Sequence Diagram (continued)
+                  Figure 41 : Employee Sequence Diagram (continued)
 ```
 
 ## 4.7.Database Design 
 ### 4.7.1 ER Diagram
 ![ERDiagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/ERDiagram.png)
 ```
-                  Figure 29 : ER Diagram
+                  Figure 42 : ER Diagram
 ```
 ### 4.7.2 No-SQL Diagram
 ![ERDiagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/nosql_1)
 ```
-                  Figure 30 : No-SQL Diagram
+                  Figure 43 : No-SQL Diagram
 ```
 
 # 5. CONCLUSION
