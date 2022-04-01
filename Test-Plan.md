@@ -77,9 +77,9 @@ Customer clicks "Confirm And Finish" button.
 ## 6.2 Employee Operations(EO)
 #### 6.2.1 Subfeatures to be tested for employee
 ##### 6.2.1.1 Login Button (EO.LG_BTN)
-The customer goes to the login page by clicking the "Login" button in the hamburger menu. 
+Employee goes to the login page by clicking the "Login" button in the hamburger menu. 
 ##### 6.2.1.2 Login Page (EO.LP)
-The customer writes the required information and clicks the "Login" button. 
+Employee writes the required information and clicks the "Login" button. 
 ##### 6.2.1.3 Edit Profile Page (EO.EPP)
 Employees can edit their profile.
 ##### 6.2.1.4 Accept Order Button (EO.AO_BTN)
