@@ -51,31 +51,40 @@ Employee can view the order address by clicking on the map.
 # 7. TEST DETAİLED TEST CASES
 ## 7.1 CO.LG.01
 ![CUSTOMER LOGİN 1](https://user-images.githubusercontent.com/93727443/161315522-1bc2be08-2d81-4fb5-a5a2-895884a1e0c1.png)
-### 7.2 CO.LG.02
+## 7.2 CO.LG.02
 ![CUSTOMER LOGİN 2](https://user-images.githubusercontent.com/93727443/161315704-27a96a49-b6ad-41cd-9c7a-8aeb972b6fd1.png)
-#### 7.3 CO.SU.01
+## 7.3 CO.SU.01
 ![CUSTOMER SIGNUP](https://user-images.githubusercontent.com/93727443/161315955-67d6755b-5763-4332-b972-9fa2a9d6577b.png)
-##### 7.4 CO.SU.02
+## 7.4 CO.SU.02
 ![CUSTOMER SİGN UP 2](https://user-images.githubusercontent.com/93727443/161316026-6f9ef007-5886-4f64-a9ae-f5b5a2320a8e.png)
-#####7.5 CO.EPP_BTN.01
+##7.5 CO.EPP_BTN.01
 ![customer edit](https://user-images.githubusercontent.com/93727443/161316299-d324e5ff-6419-4918-a5fc-902d58b9c72d.png)
-#### 7.6 CO.PROF_BTN.01
+##7.6 CO.PROF_BTN.01
 ![CUSTOMER PROFİL VİEW](https://user-images.githubusercontent.com/93727443/161316438-e56087c4-73bf-47b8-ba8d-6ed8710a368f.png)
-#### 7.7 CO.PROF_BTN.02
+## 7.7 CO.PROF_BTN.02
 ![CUSTOMER PROFİL2](https://user-images.githubusercontent.com/93727443/161316526-fc4a55d6-cf8b-4867-abaf-e46f76088ce3.png)
-#### 7.8 CO.ATC_BTN.01
+## 7.8 CO.ATC_BTN.01
 ![add shop](https://user-images.githubusercontent.com/93727443/161316650-ec212c05-8605-4f46-87eb-65ae7305c9fd.png)
 #### 7.9 CO.ETCP_BTN.01
 ![edit shop](https://user-images.githubusercontent.com/93727443/161316840-2d937cb5-e1ad-4249-805c-37d8398135c5.png)
 ###########7.10 CO.PAY_BTN.01
 
 ![payment](https://user-images.githubusercontent.com/93727443/161316940-4ebe1ef8-ec41-4123-9bd5-c16e6f5e3d45.png)
-##### 7.11 CO.CCP_BTN.01
+## 7.11 CO.CCP_BTN.01
 
 ![CHOOSE CATALOG](https://user-images.githubusercontent.com/93727443/161317151-e811d676-dcd9-4837-872c-51e8922d37d6.png)
-##### 7.12 CO.C
+## 7.12 CO.CCP_BTN.01
 ![CUSTOMER PRODUCTS](https://user-images.githubusercontent.com/93727443/161317242-c2230e88-003d-4b59-bb70-0a164cbd2039.png)
 PP_BTN.O1
+## 7.13 CO.AR_BTN.01
+
+![ar](https://user-images.githubusercontent.com/93727443/161317718-d0a72736-8363-4e1d-b498-68239fccc4c8.png)
+## 7.14 EO.LG.01
+![EMPLOYEE LOGİN1](https://user-images.githubusercontent.com/93727443/161317829-99480814-fba1-405d-af8a-712c6d3aa454.png)
+## 7.15 EO.LG.02
+![EMPLOYEE LOGİN2](https://user-images.githubusercontent.com/93727443/161317907-98b6f66a-ff4d-4495-8d04-9320eaaadd0b.png)
+## 7.16 EO.EPP_BTN.01
+![EDİT EMPLOYEE](https://user-images.githubusercontent.com/93727443/161318401-dee67c7a-b55a-41e2-abdb-616b0879f696.png)
 
 
 
