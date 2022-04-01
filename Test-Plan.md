@@ -1,3 +1,48 @@
+# 1.INTRODUCTION
+This test plan has been created to organize the test processes to be applied for the Kloti Online Shopping System application. This document is intended to be a reference for team members on features to be tested or not tested, details of test cases, workflow and methods planned to be tested.
+## 1.1 Version Control
+version control foto gelicek
+## 1.2 Overview
+In this document, we aim to check how well the AR feature of the mobile application pages fulfills the features we specified in the SRS and SDD sections. Each of the pages in the Kloti Online Shopping Application will be subjected to a test.
+## 1.3 Scope
+This document contains test cases for two types of users. It includes test scenarios for customers to login, register, log out, checkout, add to cart, edit cart, select product, try selected product with AR, edit profile and view profile pages. For employees, it includes test scenarios for viewing the map, viewing past orders, viewing current orders, logging into the system, exiting the system and editing the order status. Each page and its functions will be examined in detail. This document explains the test requirements, test scenarios, how tests will be passed or failed, and test scenarios. The purpose of the document is to explain what to test and how to perform test cases.
+## 1.4 Terminology
+terminology foto gelicek
+
+# 2. FEATURES TO BE TESTED
+The user interface of Kloti Online Shopping application contains 16 pages where users (registered customer and employee) can communicate with the application. We classify the pages as Sign In(SI), Sign Up(SU), Sign Out(SO), Add To Cart(ATC), Edit Cart(EC), Augmented Reality(AR), Edit Profile (EP), Google Maps Navigation(GMN), Past Orders (PO), Order Status(OS). Brief descriptions of all the major features to be tested are listed in below.
+## 2.1 Main Page (MP)
+The first page users will see when entering the app. It has a different interface for two types of users. Customer main page slider, buttons with products, a hamburger menu located on the left side of the appbar, buttons for sign in and sign up in the hamburger menu. If the user is logged in, there will be edit profile and sign out in the hamburger menu.
+## 2.2 Sıgn Up (SU)
+Customers enter an email, password and personal phone number. Then the user presses the Sign Up button, after this process their profiles are created successfully.
+## 2.3 Sıgn In (SI)
+Users (employee and customer) enter their email and password. After clicking the Sign In button, customers are directed to the main menu prepared for users, and employees are directed to the main page created for employees.
+## 2.4 Add To Cart (ATC)
+Customers click the Add To Cart button on the product page, then the product is successfully added to the cart.
+## 2.5 Edit Cart (EC)
+By clicking the My Cart button, customers view their carts and either remove the product in the cart or increase the amount of products.
+## 2.6 Augmented Reality (AR)
+Customer clicks the camera icon on the product page. Afterwards, the product they want to try is successfully seen on their cameras.
+## 2.7 Edit Profile (EP)
+Users click on the My Profile button from the hamburger menu. Then they are successfully redirected to my profile page and edit their profile.
+## 2.8 Past Orders (PO)
+Employees click on my previous orders button on the down bar. Then they are directed to my previous orders page.
+
+# 3.  FEATURES NOT TO BE TESTED
+The hardware of the mobile device will not be tested. In the test scenario, features such as problems with the camera, whether the device is AR compatible, whether the internet connection is working properly will not be tested.
+
+# 4. ITEM PASS/FAIL CRITERIA
+The criteria for deciding under which conditions the test case succeeds and under which conditions it fails.
+## 4.1 EXIT CRITERIA
+The conditions under which the product test was successful are described below.
+* 100% of Test Scenarios run successfully.
+* 90% of test cases passed successfully.
+* All priority cases passed the test.
+
+# 5. REFERENCES
+Group4_SDD, JANUARY 1, 2022
+Group4_SRS, JANUARY 5, 2022
+
 # 6. TEST DESIGN SPECIFICATIONS
 ## 6.1 Customer Operations(CO)
 #### 6.1.1 Subfeatures to be tested for customer
