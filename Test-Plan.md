@@ -40,8 +40,8 @@ The conditions under which the product test was successful are described below.
 * All priority cases passed the test.
 
 # 5. REFERENCES
-Group4_SDD, JANUARY 1, 2022
-Group4_SRS, JANUARY 5, 2022
+* Group4_SDD, JANUARY 1, 2022
+* Group4_SRS, JANUARY 5, 2022
 
 # 6. TEST DESIGN SPECIFICATIONS
 ## 6.1 Customer Operations(CO)
