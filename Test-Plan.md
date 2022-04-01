@@ -81,7 +81,7 @@ Customer clicks "Confirm And Finish" button.
 ![Sign Up Button ](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/CO.SU_BTN.PNG)
 
 ##### 6.1.2.2 Sign Up Page (CO.SUP)
-![Sign Up Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.sup.PNG) (CO.SUP)
+![Sign Up Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.sup.PNG) 
 
 ##### 6.1.2.3 Login Button (CO.LG_BTN)
 ![Login Button](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.lg_btn.PNG)
@@ -138,6 +138,17 @@ The employee can view their past orders by clicking the my "Previous Orders" but
 The employee can update the order status by clicking the "Edit Order Status" button. 
 ##### 6.2.1.8 View Google Maps (EO.VGM_BTN)
 Employee can view the order address by clicking on the map. 
+
+#### 6.2.2 Test Cases For Employee
+
+
+
+
+
+
+
+
+
 
 # 7. TEST DETAİLED TEST CASES
 ## 7.1 CO.LG.01
