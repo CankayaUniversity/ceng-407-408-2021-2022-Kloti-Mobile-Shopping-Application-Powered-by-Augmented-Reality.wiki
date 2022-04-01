@@ -101,6 +101,23 @@ Customer clicks "Confirm And Finish" button.
 ##### 6.1.2.8 Product Review Page (CO.PRP)
 ![CO.PRP](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.prp.PNG)
 
+##### 6.1.2.9 Product Trial Button (CO.PT_BTN)
+![pt_btn](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.pt_btn.PNG)
+
+##### 6.1.2.10 Add To Shopping Cart Button (CO.ATC_BTN)
+![atc_btn](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.atc_btn.PNG)
+
+##### 6.1.2.11 Edit The Shopping Cart Page (CO.ETCP)
+![Edit SC](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.etcp.PNG)
+
+##### 6.1.2.12 Confirm Cart Button (CO.CC_BTN)
+![cc_btn](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.cc_btn.PNG)
+
+##### 6.1.2.13  Payment Page (CO.PP)
+![paymentp](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.pp.PNG)
+
+##### 6.1.2.14 Confirm And Finish Button (CO.CAF_BTN)
+![caf](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.caf_btn.PNG)
 
 
 ## 6.2 Employee Operations(EO)
