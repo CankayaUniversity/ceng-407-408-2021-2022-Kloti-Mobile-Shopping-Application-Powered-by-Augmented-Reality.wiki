@@ -65,12 +65,12 @@ Employee can view the order address by clicking on the map.
 ![CUSTOMER PROFİL2](https://user-images.githubusercontent.com/93727443/161316526-fc4a55d6-cf8b-4867-abaf-e46f76088ce3.png)
 ## 7.8 CO.ATC_BTN.01
 ![add shop](https://user-images.githubusercontent.com/93727443/161316650-ec212c05-8605-4f46-87eb-65ae7305c9fd.png)
-#### 7.9 CO.ETCP_BTN.01
+## 7.9 CO.ETCP_BTN.01
 ![edit shop](https://user-images.githubusercontent.com/93727443/161316840-2d937cb5-e1ad-4249-805c-37d8398135c5.png)
 ###########7.10 CO.PAY_BTN.01
 
 ![payment](https://user-images.githubusercontent.com/93727443/161316940-4ebe1ef8-ec41-4123-9bd5-c16e6f5e3d45.png)
-## 7.11 CO.CCP_BTN.01
+##7.11 CO.CCP_BTN.01
 
 ![CHOOSE CATALOG](https://user-images.githubusercontent.com/93727443/161317151-e811d676-dcd9-4837-872c-51e8922d37d6.png)
 ## 7.12 CO.CCP_BTN.01
