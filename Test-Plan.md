@@ -67,7 +67,7 @@ Employee can view the order address by clicking on the map.
 ![add shop](https://user-images.githubusercontent.com/93727443/161316650-ec212c05-8605-4f46-87eb-65ae7305c9fd.png)
 ## 7.9 CO.ETCP_BTN.01
 ![edit shop](https://user-images.githubusercontent.com/93727443/161316840-2d937cb5-e1ad-4249-805c-37d8398135c5.png)
-###########7.10 CO.PAY_BTN.01
+##7.10 CO.PAY_BTN.01
 
 ![payment](https://user-images.githubusercontent.com/93727443/161316940-4ebe1ef8-ec41-4123-9bd5-c16e6f5e3d45.png)
 ##7.11 CO.CCP_BTN.01
@@ -85,6 +85,15 @@ PP_BTN.O1
 ![EMPLOYEE LOGİN2](https://user-images.githubusercontent.com/93727443/161317907-98b6f66a-ff4d-4495-8d04-9320eaaadd0b.png)
 ## 7.16 EO.EPP_BTN.01
 ![EDİT EMPLOYEE](https://user-images.githubusercontent.com/93727443/161318401-dee67c7a-b55a-41e2-abdb-616b0879f696.png)
+## 7.17 EO.VİORD_BTN.01
+![viord](https://user-images.githubusercontent.com/93727443/161318787-5b7a20b1-982c-4988-88ad-42a789d94b4b.png)
+## 7.18 EO.VİORD_BTN.02
+![viord2](https://user-images.githubusercontent.com/93727443/161318956-02421441-4a5a-47ae-90e1-07d03e375b94.png)
+## 7.19 EO.EDORD_BTN.01
+![order statu](https://user-images.githubusercontent.com/93727443/161319038-1b5f705a-881e-4a46-8100-c1600b9fe88c.png)
+##7.20 EO.NAV_BTN.01
+
+![navigasyon](https://user-images.githubusercontent.com/93727443/161319156-72133af2-bc2c-484d-8feb-925934e0d158.png)
 
 
 
