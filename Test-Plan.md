@@ -140,14 +140,29 @@ The employee can update the order status by clicking the "Edit Order Status" but
 Employee can view the order address by clicking on the map. 
 
 #### 6.2.2 Test Cases For Employee
+##### 6.2.2.1 Login Button (EO.LG_BTN)
+![loginemployeebutton](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/EO.LG_BTN.PNG)
 
+##### 6.2.2.2 Login Page (EO.LP)
+![loginpageeo](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/EO.LP.PNG)
 
+##### 6.2.2.3 Edit Profile Page (EO.EPP)
+![eo.epp](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/eo.epp.PNG)
 
+##### 6.2.2.4 Accept Order Button (EO.AO_BTN)
+![eo.ao_btn](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/eo.ao_btn.PNG)
 
+##### 6.2.2.5 Reject Order Button (EO.RO_BTN)
+![eo.ro_btn](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/eo.ro_btn.PNG)
 
+##### 6.2.2.6 Previous Orders Button (EO.VPO_BTN)
+![eo.vpo_btn](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/eo.vpo_btn.PNG)
 
+##### 6.2.2.7 Edit Order Status Button (EO.EOS_BTN)
+![eo.eos_btn](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/eo.eos_btn.PNG)
 
-
+##### 6.2.2.8 View Google Maps (EO.VGM_BTN)
+![eo.vgm_btn](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/eo.vgm_btn.PNG)
 
 
 # 7. TEST DETAİLED TEST CASES
