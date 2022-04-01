@@ -74,30 +74,30 @@ Employee can view the order address by clicking on the map.
 
 ##7.12 CO.PAY_BTN.01
 ![payment](https://user-images.githubusercontent.com/93727443/161316940-4ebe1ef8-ec41-4123-9bd5-c16e6f5e3d45.png)
-##7.11 CO.CCP_BTN.01
+##7.13 CO.CCP_BTN.01
 
 ![CHOOSE CATALOG](https://user-images.githubusercontent.com/93727443/161317151-e811d676-dcd9-4837-872c-51e8922d37d6.png)
-## 7.13 CO.CCP_BTN.01
+## 7.14 CO.CCP_BTN.01
 ![CUSTOMER PRODUCTS](https://user-images.githubusercontent.com/93727443/161317242-c2230e88-003d-4b59-bb70-0a164cbd2039.png)
-## 7.14 CO.AR_BTN.01
+## 7.15 CO.AR_BTN.01
 
 ![ar](https://user-images.githubusercontent.com/93727443/161317718-d0a72736-8363-4e1d-b498-68239fccc4c8.png)
-## 7.15 EO.LG.01
+## 7.16 EO.LG.01
 ![EMPLOYEE LOGİN1](https://user-images.githubusercontent.com/93727443/161317829-99480814-fba1-405d-af8a-712c6d3aa454.png)
-## 7.16 EO.LG.02
+## 7.17 EO.LG.02
 ![EMPLOYEE LOGİN2](https://user-images.githubusercontent.com/93727443/161317907-98b6f66a-ff4d-4495-8d04-9320eaaadd0b.png)
-##7.17 EO.LG.03
+##7.18 EO.LG.03
 ![login3](https://user-images.githubusercontent.com/93727443/161323096-70732812-c107-4661-8e06-d253ed92bce2.png)
 
-## 7.18 EO.EPP_BTN.01
+## 7.19 EO.EPP_BTN.01
 ![EDİT EMPLOYEE](https://user-images.githubusercontent.com/93727443/161318401-dee67c7a-b55a-41e2-abdb-616b0879f696.png)
-## 7.19 EO.VİORD_BTN.01
+## 7.20 EO.VİORD_BTN.01
 ![viord](https://user-images.githubusercontent.com/93727443/161318787-5b7a20b1-982c-4988-88ad-42a789d94b4b.png)
-## 7.20 EO.VİORD_BTN.02
+## 7.21 EO.VİORD_BTN.02
 ![viord2](https://user-images.githubusercontent.com/93727443/161318956-02421441-4a5a-47ae-90e1-07d03e375b94.png)
-## 7.21 EO.EDORD_BTN.01
+## 7.22 EO.EDORD_BTN.01
 ![order statu](https://user-images.githubusercontent.com/93727443/161319038-1b5f705a-881e-4a46-8100-c1600b9fe88c.png)
-## 7.22 EO.NAV_BTN.01
+## 7.23 EO.NAV_BTN.01
 
 ![navigasyon](https://user-images.githubusercontent.com/93727443/161319156-72133af2-bc2c-484d-8feb-925934e0d158.png)
 
