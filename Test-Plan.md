@@ -93,13 +93,13 @@ Employee can view the order address by clicking on the map.
 ## 7.19 EO.AO_BTN.01
 ![ao](https://user-images.githubusercontent.com/93727443/161326351-c132a8b5-9cdb-4e20-bbdb-f45668d2e407.png)
 
-## 7.21 EO.RO_BTN.02
+## 7.20 EO.RO_BTN.02
 ![ro](https://user-images.githubusercontent.com/93727443/161326380-74232bfb-e43a-464d-a817-572099d86c3c.png)
 
-## 7.22 EO.EOS_BTN.01
+## 7.21 EO.EOS_BTN.01
 ![EOS](https://user-images.githubusercontent.com/93727443/161326441-c2c8977c-1fff-4a18-8f46-b444d1cae0c3.png)
 
-## 7.23 EO.VGM_BTN.01
+## 7.22 EO.VGM_BTN.01
 
 ![VGM](https://user-images.githubusercontent.com/93727443/161326471-904a4a2d-a23b-4979-96f9-fd6061ce63ea.png)
 
