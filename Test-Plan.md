@@ -72,10 +72,9 @@ Employee can view the order address by clicking on the map.
 ## 7.11 CO.ETCP_BTN.01
 ![edit shop](https://user-images.githubusercontent.com/93727443/161316840-2d937cb5-e1ad-4249-805c-37d8398135c5.png)
 
-##7.12 CO.PAY_BTN.01
+## 7.12 CO.PAY_BTN.01
 ![payment](https://user-images.githubusercontent.com/93727443/161316940-4ebe1ef8-ec41-4123-9bd5-c16e6f5e3d45.png)
-##7.13 CO.CCP_BTN.01
-
+## 7.13 CO.CCP_BTN.01
 ![CHOOSE CATALOG](https://user-images.githubusercontent.com/93727443/161317151-e811d676-dcd9-4837-872c-51e8922d37d6.png)
 ## 7.14 CO.CCP_BTN.01
 ![CUSTOMER PRODUCTS](https://user-images.githubusercontent.com/93727443/161317242-c2230e88-003d-4b59-bb70-0a164cbd2039.png)
@@ -86,7 +85,7 @@ Employee can view the order address by clicking on the map.
 ![EMPLOYEE LOGİN1](https://user-images.githubusercontent.com/93727443/161317829-99480814-fba1-405d-af8a-712c6d3aa454.png)
 ## 7.17 EO.LG.02
 ![EMPLOYEE LOGİN2](https://user-images.githubusercontent.com/93727443/161317907-98b6f66a-ff4d-4495-8d04-9320eaaadd0b.png)
-##7.18 EO.LG.03
+## 7.18 EO.LG.03
 ![login3](https://user-images.githubusercontent.com/93727443/161323096-70732812-c107-4661-8e06-d253ed92bce2.png)
 
 ## 7.19 EO.EPP_BTN.01
