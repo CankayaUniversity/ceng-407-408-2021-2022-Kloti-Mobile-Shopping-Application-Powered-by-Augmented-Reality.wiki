@@ -72,7 +72,8 @@ Employee can view the order address by clicking on the map.
 ![edit shop](https://user-images.githubusercontent.com/93727443/161316840-2d937cb5-e1ad-4249-805c-37d8398135c5.png)
 
 ## 7.11 CO.PP_BTN.01
-![payment](https://user-images.githubusercontent.com/93727443/161316940-4ebe1ef8-ec41-4123-9bd5-c16e6f5e3d45.png)
+![PP](https://user-images.githubusercontent.com/93727443/161326675-ddbf0cff-69db-49e6-8fcc-07b7620fb6d4.png)
+
 ## 7.12 CO.CCP_BTN.01
 ![CHOOSE CATALOG](https://user-images.githubusercontent.com/93727443/161317151-e811d676-dcd9-4837-872c-51e8922d37d6.png)
 ## 7.13 CO.CCP_BTN.01
