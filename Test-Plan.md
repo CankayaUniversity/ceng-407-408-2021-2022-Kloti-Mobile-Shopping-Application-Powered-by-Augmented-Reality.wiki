@@ -1,7 +1,7 @@
 # 1.INTRODUCTION
 This test plan has been created to organize the test processes to be applied for the Kloti Online Shopping System application. This document is intended to be a reference for team members on features to be tested or not tested, details of test cases, workflow and methods planned to be tested.
 ## 1.1 Version Control
-version control foto gelicek
+![version_control](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/version_control.PNG)
 ## 1.2 Overview
 In this document, we aim to check how well the AR feature of the mobile application pages fulfills the features we specified in the SRS and SDD sections. Each of the pages in the Kloti Online Shopping Application will be subjected to a test.
 ## 1.3 Scope
