@@ -86,7 +86,7 @@ Employee can view the order address by clicking on the map.
 ## 7.17 EO.LG.02
 ![EMPLOYEE LOGİN2](https://user-images.githubusercontent.com/93727443/161317907-98b6f66a-ff4d-4495-8d04-9320eaaadd0b.png)
 ## 7.18 EO.LG.03
-![login3](https://user-images.githubusercontent.com/93727443/161323096-70732812-c107-4661-8e06-d253ed92bce2.png)
+![eo login3](https://user-images.githubusercontent.com/93727443/161323677-f725d016-1f19-437c-bd1d-16c4ef1f8635.png)
 
 ## 7.19 EO.EPP_BTN.01
 ![EDİT EMPLOYEE](https://user-images.githubusercontent.com/93727443/161318401-dee67c7a-b55a-41e2-abdb-616b0879f696.png)
