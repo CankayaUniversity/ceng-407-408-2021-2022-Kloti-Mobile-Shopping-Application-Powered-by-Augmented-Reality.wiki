@@ -74,6 +74,35 @@ The customer clicks the "Confirm Cart" button and goes to the payment page.
 The customer chooses the payment method and confirms the contracts.
 ##### 6.1.1.14 Confirm And Finish Button (CO.CAF_BTN)
 Customer clicks "Confirm And Finish" button.
+
+#### 6.1.2 Test Cases For Customer
+
+##### 6.1.2.1 Sign Up Button (CO.SU_BTN)
+![Sign Up Button ](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/CO.SU_BTN.PNG)
+
+##### 6.1.2.2 Sign Up Page (CO.SUP)
+![Sign Up Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.sup.PNG) (CO.SUP)
+
+##### 6.1.2.3 Login Button (CO.LG_BTN)
+![Login Button](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.lg_btn.PNG)
+
+##### 6.1.2.4 Login Page (CO.LP)
+![Login Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/CO.LP.PNG)
+
+##### 6.1.2.5 Edit Profile Page (CO.EPP)
+![Edit Profile Page Customer](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.epp.PNG)
+
+##### 6.1.2.6 Choose Catalog Page (CO.CCP)
+![Choose Catalog Page ](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.ccp.PNG)
+
+##### 6.1.2.7 Choose Product Page (CO.CPP)
+![CCp](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.cppp.PNG)
+
+##### 6.1.2.8 Product Review Page (CO.PRP)
+![CO.PRP](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.prp.PNG)
+
+
+
 ## 6.2 Employee Operations(EO)
 #### 6.2.1 Subfeatures to be tested for employee
 ##### 6.2.1.1 Login Button (EO.LG_BTN)
