@@ -10,6 +10,8 @@ The user is directed to this page after clicking the register button on the firs
 
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/signup.jpg" align="left" height="800" width="500" ><br>
 
+
+
 ## 3)Home Page for Customer
 
 There are brands on the main page of the application, the user can see which brands exist from here, and they can go to the pages of those brands by clicking on the brands they can also be informed about discounts. Users can access their baskets with the basket icon next to the home page icon in the application. They can also access the notifications they receive with the notifications icon.To log out of the application, users can click the log out button on the top right.
