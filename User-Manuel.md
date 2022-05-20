@@ -14,5 +14,5 @@ The user is directed to this page after clicking the register button on the firs
 
 There are brands on the main page of the application, the user can see which brands exist from here, and they can go to the pages of those brands by clicking on the brands they can also be informed about discounts. Users can access their baskets with the basket icon next to the home page icon in the application. They can also access the notifications they receive with the notifications icon.To log out of the application, users can click the log out button on the top right.
 
-<img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/7ed46028d32b151cc64ef4e6dd067966def72b8f/photo/homepage.jpg" align="left" height="800" width="500" >
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/7ed46028d32b151cc64ef4e6dd067966def72b8f/photo/homepage.jpg" align="left" height="800" width="500" ><br>
 
