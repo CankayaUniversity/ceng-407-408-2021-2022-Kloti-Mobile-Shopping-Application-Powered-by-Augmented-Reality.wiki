@@ -13,6 +13,12 @@ The user is directed to this page after clicking the register button on the firs
 
 ## 3)Home Page for Customer
 There are brands on the main page of the application, the user can see which brands exist from here, and they can go to the pages of those brands by clicking on the brands they can also be informed about discounts. Users can access their baskets with the basket icon next to the home page icon in the application. They can also access the notifications they receive with the notifications icon.To log out of the application, users can click the log out button on the top right.
+
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/7ed46028d32b151cc64ef4e6dd067966def72b8f/photo/homepage.jpg" align="left" height="800" width="500" ><br>
+
+## 4)Catelog  Page
+In order to enter the catalog pages of the brands, the user must click on the icons of the brands from their home page. After this process, they will see the categories of products belonging to those brands, users should click on the icon of the product type they want to buy. For example, if she wants shoes, she should click on the shoe icon. After this process, they will see products belonging to those brands and the user can examine the models and prices of the products here.
+
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/7ed46028d32b151cc64ef4e6dd067966def72b8f/photo/menwomen.jpg"align="left" height="800" width="500" ><br>
 
 
