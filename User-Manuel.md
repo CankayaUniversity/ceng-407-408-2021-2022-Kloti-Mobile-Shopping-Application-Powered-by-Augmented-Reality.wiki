@@ -19,6 +19,7 @@ There are brands on the main page of the application, the user can see which bra
 
 ## 4)HamburgerMenu for UnknownUser 
 In order to access this section, users must click on the icon with the three lines in the upper left corner of the application. After this, users who are not members of the application will have the option to register and login on the screen. Users who want to become a member click on the register option and fill in the information on the registration page correctly and register they may be.
+
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/7ed46028d32b151cc64ef4e6dd067966def72b8f/photo/HamburgerMenuForUnknownUser.PNG" height="800" width="500"><br>
 
 ## 5)HamburgerMenu for RegisteredUser
@@ -34,4 +35,20 @@ In order to enter the catalog pages of the brands, the user must click on the ic
 The user can get information about the product on this page, such as the quality of the fabric of the product. Also, the user can access different colors of the product from here, by clicking on the color icon in the color option, and by clicking on the plus and minus icons at the bottom left, they can determine how many they will buy. By clicking the camera button, it directs you to the AR page, and by clicking the like button, the product is added as favorites. By clicking the add to cart button, the user adds the selected product to his cart. To access this page, it is sufficient for the user to click on the picture of the product from the category page.
 
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/7ed46028d32b151cc64ef4e6dd067966def72b8f/photo/product.jpg" height="800" width="500"><br>
+
+## 8)Shopping Card Page
+On this page, the user can access the products he has added to his cart and see the total amount he will pay from here, by clicking the confirm cart button to purchase the products. After this process, the user is directed to the payment page.
+
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/7ed46028d32b151cc64ef4e6dd067966def72b8f/photo/UserShoppingCart.PNG" height="800" width="500"><br>
+
+## 9)Payment Page
+The user must enter the address information on this page, then click on the cash option, and finally click on the confirm and finish button to complete the transaction.
+
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/7ed46028d32b151cc64ef4e6dd067966def72b8f/photo/UserPaymentPage.PNG" height="800" width="500"><br>
+
+## 10)Edit Profile Page
+In order for the user to access this page, click on edit profile from the hamburger menu, and then their own information will appear. The user should click on the edit button below for the information they want to edit, then after changing the information, they click the save button to complete the process.
+
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/7ed46028d32b151cc64ef4e6dd067966def72b8f/photo/UserEditProfile.PNG" height="800" width="500"><br>
+
 
