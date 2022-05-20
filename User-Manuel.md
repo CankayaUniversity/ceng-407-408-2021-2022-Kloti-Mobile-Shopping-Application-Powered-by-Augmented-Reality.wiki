@@ -8,7 +8,7 @@ After installing the application from the play store or app store, the user will
 ## 2)Sign Up Page
 The user is directed to this page after clicking the register button on the first page. After filling in the required information from the user, the user presses the register button and now has an account.
 
-<img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/signup.jpg" align="left"  height="800" width="500" ><br>
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/signup.jpg"  height="800" width="500" ><br>
 
 
 ## 3)Home Page for Customer
