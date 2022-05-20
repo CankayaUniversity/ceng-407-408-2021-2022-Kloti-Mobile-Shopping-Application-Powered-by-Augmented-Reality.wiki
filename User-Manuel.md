@@ -51,4 +51,15 @@ In order for the user to access this page, click on edit profile from the hambur
 
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/7ed46028d32b151cc64ef4e6dd067966def72b8f/photo/UserEditProfile.PNG" height="800" width="500"><br>
 
+## 11)Home Page for Employee
+After opening the running application, the main page appears, on the main page there are current orders and previous orders with navigation. If the employee wants to confirm the order, she must click on the accept button under the box with information about the order, if she wants to reject it, she must click on the reject button. To see your previous orders, click on the box that says my previous orders.
+
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/7ed46028d32b151cc64ef4e6dd067966def72b8f/photo/EmployeeMainPage.PNG" height="800" width="500"><br>
+
+## 12)Previous Order Page
+After the employee clicks on the box that says My orders before the home page, this page appears. On this page, employees can access information about the orders they have delivered.
+
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/7ed46028d32b151cc64ef4e6dd067966def72b8f/photo/EmployeePreviousOrders.PNG" height="800" width="500"><br>
+
+
 
