@@ -234,5 +234,8 @@ Employee can view the order address by clicking on the map.
 ## 8.2 Summary Of Test Results
 All of the test cases have been executed and evaluated.
 
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/summarytest.PNG"  height="800" width="500" ><br>
+
+
 ## 8.3 Exit Criteria
 
