@@ -221,7 +221,18 @@ Employee can view the order address by clicking on the map.
 
 ![VGM](https://user-images.githubusercontent.com/93727443/161326471-904a4a2d-a23b-4979-96f9-fd6061ce63ea.png)
 
+# 8 Test Plan Results
+## 8.1 Individual Test Results
+### 8.1.1 Tables Of Individual Test Results For Customer
+
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/resultemployee.PNG"  height="800" width="500" ><br>
+
+### 8.1.2 Tables Of Individual Test Results For Employee
+
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/employeeresult.PNG"  height="800" width="500" ><br>
+
+## 8.2 Summary Of Test Results
 
 
-
+## 8.3 Exit Criteria
 
