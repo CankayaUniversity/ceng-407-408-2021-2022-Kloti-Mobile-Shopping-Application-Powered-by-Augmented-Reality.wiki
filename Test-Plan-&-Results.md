@@ -35,9 +35,9 @@ The hardware of the mobile device will not be tested. In the test scenario, feat
 The criteria for deciding under which conditions the test case succeeds and under which conditions it fails.
 ## 4.1 EXIT CRITERIA
 The conditions under which the product test was successful are described below.
-* 100% of Test Scenarios run successfully.
-* 90% of test cases passed successfully.
-* All priority cases passed the test.
+* 90% of Test Scenarios run successfully.
+* 85% of test cases passed successfully.
+
 
 # 5. REFERENCES
 * Group4_SDD, JANUARY 1, 2022
