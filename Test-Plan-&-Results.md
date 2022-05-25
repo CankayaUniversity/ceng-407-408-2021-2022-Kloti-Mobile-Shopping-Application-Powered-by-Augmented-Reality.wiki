@@ -238,4 +238,6 @@ All of the test cases have been executed and evaluated.
 
 
 ## 8.3 Exit Criteria
+Exit Criteria is provided.
 
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/exitcriteria.PNG"   ><br>
