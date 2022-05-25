@@ -232,7 +232,7 @@ Employee can view the order address by clicking on the map.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/employeeresult.PNG"  height="800" width="500" ><br>
 
 ## 8.2 Summary Of Test Results
-
+All of the test cases have been executed and evaluated.
 
 ## 8.3 Exit Criteria
 
