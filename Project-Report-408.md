@@ -642,7 +642,7 @@ This test plan has been created to organize the test processes to be applied for
 application. This document is intended to be a reference for team members on features to be tested or not tested,
 details of test cases, workflow and methods planned to be tested.
 ### 5.1.1 Version Control
-![Version Control](photo/version_control.PNG)
+![Version Control](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/ photo/version_control.PNG)
 ### 5.1.2 Overview
 In this document, we aim to check how well the AR feature of the mobile application pages fulfills the features we
 specified in the SRS and SDD sections. Each of the pages in the Kloti Online Shopping Application will be subjected to
@@ -656,7 +656,7 @@ in detail. This document explains the test requirements, test scenarios, how tes
 scenarios. The purpose of the document is to explain what to test and how to perform test cases.
 
 ###5.1.4 Terminology
-![Terminology](photo/terminology_table.PNG)
+![Terminology](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/terminology_table.PNG)
 # 5.2 FEATURES TO BE TESTED
 The user interface of Kloti Online Shopping application contains 16 pages where users (registered customer and
 employee) can communicate with the application. We classify the pages as Sign In(SI), Sign Up(SU), Sign Out(SO), Add
@@ -729,17 +729,20 @@ The customer chooses the payment method and confirms the contracts.
 Customer clicks "Confirm And Finish" button.
 ### 5.5.1.2 Test Cases For Customer
 ### 5.5.1.2.1 Sign Up Button (CO.SU_BTN)
-![CO.SU_BTN](photo/CO.SU_BTN.PNG)
+![CO.SU_BTN](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/CO.SU_BTN.PNG)
 ### 5.5.1.2.2 Sign Up Page (CO.SUP)
-![CO.SUP](photo/co.sup.PNG)
+![CO.SUP](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.sup.PNG)
 ### 5.5.1.2.3 Login Button (CO.LG_BTN)
-![CO.LG_BTN](photo/co.lg_btn.PNG)
+![CO.LG_BTN](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.lg_btn.PNG)
 ### 5.5.1.2.4 Login Page (CO.LP)
-![CO.LP](photo/CO.LP.PNG)
+![CO.LP](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/CO.LP.PNG)
 ### 5.5.1.2.5 Edit Profile Page (CO.EPP)
-![CO.EPP](photo/co.epp.PNG)
+![CO.EPP](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.epp.PNG)
 ### 5.5.1.2.6 Choose Catalog Page (CO.CCP)
-![CO.CCP](photo/co.ccp.PNG)
+![CO.CCP](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/co.ccp.PNG)
+### 5.5.1.2.7 Choose Product Page (CO.CPP)
+![CO.CPP](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/photo/co.cppp.PNG)
+
 
 # 9. CONCLUSION
 In Ceng 407 course, we created LR, SRS and SDD documents for our project. We did a literature review for our project in the LR document. In the SRS documentation, we have mentioned the actions that users can do in the application and the systematic factors required to use the application. In SDD documentation, we designed interfaces for users, explained how users can access and use the functions in the application from their screens, and designed various diagrams for these functions. We are planning to realize our project in the CENG 408 course. 
