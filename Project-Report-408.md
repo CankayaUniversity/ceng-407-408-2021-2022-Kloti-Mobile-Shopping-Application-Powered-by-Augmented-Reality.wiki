@@ -939,12 +939,18 @@ After the employee clicks on the box that says My orders before the home page, t
 
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/7ed46028d32b151cc64ef4e6dd067966def72b8f/photo/EmployeePreviousOrders.PNG" height="800" width="500"><br>
 
+# 7. Work Plan
+![work plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/workplan408.PNG)
+# 8. CONCLUSION
+In the Ceng 408 course, we created LR, SRS SDD Tests Plan & Results, User Manual documents for our project. We
+did a literature review for our project in the LR document. In the SRS documentation, we talked about the actions
+that users can take in the application and the systematic factors necessary to use the application. In SDD
+documentation, we designed interfaces for users, explained how users can access and use the functions in the
+application from their screens, and designed various diagrams for these functions. In the Test and Result
+documentation, we examined the working status of our application, and in the user manual documentation, we
+explained in detail how to use the application.
 
-
-# 9. CONCLUSION
-In Ceng 407 course, we created LR, SRS and SDD documents for our project. We did a literature review for our project in the LR document. In the SRS documentation, we have mentioned the actions that users can do in the application and the systematic factors required to use the application. In SDD documentation, we designed interfaces for users, explained how users can access and use the functions in the application from their screens, and designed various diagrams for these functions. We are planning to realize our project in the CENG 408 course. 
-
-# 6. REFERENCES
+# 9. REFERENCES
 [1] https://medium.com/flutter-community/what-makes-flutter-such-a-powerful-popular-sdk-85cb550935b8#:~:text=The%20one%20feature%20of%20Flutter,multiple%20codes%20for%20different%20platforms.
 
 [2] Aakanksha Tashildar, Nisha Shah, Rushabh Gala, Trishul Giri, Pranali Chavhan. APPLICATION DEVELOPMENT USING FLUTTER. 4SPPU, Department of Computer Engineering, Vishwakarma Institute of Information Technology, Pune, Maharashtra, India, 2020.
@@ -970,3 +976,5 @@ In Ceng 407 course, we created LR, SRS and SDD documents for our project. We did
 [12] "Adobe XD" [Online]. Available: https://www.adobe.com/tr/products/xd.html [Accessed: 31 December 2021].
 
 [13] "Visual Paradigm" [Online]. Available: https://online.visual-paradigm.com/drive/#diagramlist:proj=0&dashboard [Accessed: 31 December 2021].
+[14] Group4_SDD, JANUARY 1, 2022
+[15] Group4_SRS, JANUARY 5, 2022
