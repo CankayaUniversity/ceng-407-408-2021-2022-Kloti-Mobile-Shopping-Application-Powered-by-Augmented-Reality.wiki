@@ -1,1 +1,1 @@
-[Project Presentation 408](--)
+[Project Presentation 408](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/CENG408_SUNUMenson.pdf)
