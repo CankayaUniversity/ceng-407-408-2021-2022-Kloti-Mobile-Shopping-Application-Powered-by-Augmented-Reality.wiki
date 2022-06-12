@@ -32,3 +32,5 @@ Cemre Özmen - 201711053
 [Project Report 408 ](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/blob/main/photo/projectreport_ceng408.pdf)
 
 [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Project-Poster)
+
+[Project Presentation 408](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Kloti-Mobile-Shopping-Application-Powered-by-Augmented-Reality/wiki/Project-Presentation-408)
